@@ -1,0 +1,45 @@
+{
+  "unit": "mm",
+  "width": 120,
+  "height": 70,
+  "chassis": {
+    "height": 32,
+    "shape": "roundedRect",
+    "cornerRadius": 5,
+    "minGap": 1
+  },
+  "provenance": {
+    "estimated": true,
+    "source": "Fictional example for the pack editor"
+  },
+  "controls": [
+    {
+      "id": "pad-1",
+      "type": "pad",
+      "label": "1",
+      "x": 35,
+      "y": 35,
+      "w": 26,
+      "h": 22,
+      "thickness": 3,
+      "shape": "rect",
+      "rotation": 0,
+      "hit": { "shape": "rect", "x": 0, "y": 0, "w": 26, "h": 22 },
+      "led": { "x": 0, "y": 0, "spread": 2.4 }
+    },
+    {
+      "id": "knob-1",
+      "type": "knob",
+      "label": "LEVEL",
+      "x": 85,
+      "y": 35,
+      "w": 21,
+      "h": 21,
+      "thickness": 14,
+      "shape": "circle",
+      "rotation": 0,
+      "axis": { "x": 0, "y": 0 },
+      "hit": { "shape": "circle", "x": 0, "y": 0, "w": 21, "h": 21 }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "id": "flx4",
+  "name": "DDJ-FLX4",
+  "manufacturer": "Pioneer DJ",
+  "version": "1.0.0",
+  "license": "LicenseRef-JogBridge",
+  "transport": "midi",
+  "port": "DDJ-FLX4",
+  "ports": [
+    "Pioneer DDJ-FLX4",
+    "Pioneer DJ DDJ-FLX4"
+  ],
+  "legacyNames": [
+    "DDJ-FLX4"
+  ],
+  "defaultBindings": {
+    "MIDI ch1 CC 34": {
+      "action": "mouseX",
+      "mode": "delta",
+      "gain": 3
+    },
+    "MIDI ch8 note 0": {
+      "action": "key",
+      "output": "A"
+    },
+    "MIDI ch8 note 1": {
+      "action": "key",
+      "output": "S"
+    },
+    "MIDI ch8 note 2": {
+      "action": "click",
+      "output": "left"
+    },
+    "MIDI ch8 note 3": {
+      "action": "click",
+      "output": "right"
+    },
+    "MIDI ch2 CC 34": {
+      "action": "scroll",
+      "mode": "delta",
+      "gain": 0.05
+    },
+    "MIDI ch10 note 0": {
+      "action": "key",
+      "output": "A"
+    },
+    "MIDI ch10 note 1": {
+      "action": "key",
+      "output": "S"
+    },
+    "MIDI ch10 note 2": {
+      "action": "click",
+      "output": "left"
+    },
+    "MIDI ch10 note 3": {
+      "action": "click",
+      "output": "right"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "aliases": {
+    "MIDI ch1 note 36": "pad-1",
+    "MIDI ch1 CC 19": "knob-1"
+  }
+}

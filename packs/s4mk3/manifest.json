@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "id": "s4mk3",
+  "version": "1.0.0",
+  "license": "LicenseRef-JogBridge",
+  "name": "Traktor Kontrol S4 MK3",
+  "manufacturer": "Native Instruments",
+  "transport": "hid",
+  "vid": 6092,
+  "pid": 5920,
+  "usagePage": 65281,
+  "usage": 0,
+  "inputBytes": 79,
+  "autoConnect": true,
+  "startupPriority": 95,
+  "legacyNames": [
+    "Kontrol S4 MK3"
+  ],
+  "defaultBindings": {
+    "S4 A jog": {
+      "action": "mouseX",
+      "gain": 0.4,
+      "mode": "delta"
+    },
+    "S4 A pad 1": {
+      "action": "key",
+      "output": "A"
+    },
+    "S4 A pad 2": {
+      "action": "key",
+      "output": "S"
+    },
+    "S4 A pad 3": {
+      "action": "click",
+      "output": "left"
+    },
+    "S4 A pad 4": {
+      "action": "click",
+      "output": "right"
+    },
+    "S4 B jog": {
+      "action": "scroll",
+      "gain": 0.012,
+      "mode": "delta"
+    },
+    "S4 B pad 1": {
+      "action": "key",
+      "output": "A"
+    },
+    "S4 B pad 2": {
+      "action": "key",
+      "output": "S"
+    },
+    "S4 B pad 3": {
+      "action": "click",
+      "output": "left"
+    },
+    "S4 B pad 4": {
+      "action": "click",
+      "output": "right"
+    }
+  }
+}
+

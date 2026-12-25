@@ -1,0 +1,5116 @@
+{
+  "unit": "mm",
+  "width": 542,
+  "height": 339,
+  "chassis": {
+    "height": 65,
+    "bodyThickness": 46.983,
+    "cornerRadius": 3.5,
+    "shape": "roundedRect",
+    "minGap": 0.5
+  },
+  "provenance": {
+    "dimensions": "manufacturer",
+    "geometry": "estimated from top views and component proportions",
+    "estimated": [
+      "chassis.bodyThickness",
+      "chassis.cornerRadius",
+      "controls.*",
+      "print.*"
+    ],
+    "sources": [
+      "https://docs.native-instruments.com/pdf-guides/traktor/TRAKTOR_KONTROL_S4_MK3_Manual_English.pdf#page=84",
+      "https://store.djtechtools.com/cdn/shop/files/S4MK3_Green.jpg?v=1691699040&width=3840"
+    ]
+  },
+  "title": "TRAKTOR KONTROL S4 MK3",
+  "finish": {
+    "color": "#242527",
+    "roughness": 0.52,
+    "metallic": 0.45
+  },
+  "controls": [
+    {
+      "id": "S4 A FX knob 1",
+      "type": "knob",
+      "x": 22.3615,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 A FX button 1",
+      "type": "button",
+      "x": 22.3615,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "ON",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 A FX knob 2",
+      "type": "knob",
+      "x": 52.7092,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 A FX button 2",
+      "type": "button",
+      "x": 52.7092,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "1",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 A FX knob 3",
+      "type": "knob",
+      "x": 83.057,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 A FX button 3",
+      "type": "button",
+      "x": 83.057,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "2",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 A FX knob 4",
+      "type": "knob",
+      "x": 113.4047,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 A FX button 4",
+      "type": "button",
+      "x": 113.4047,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "3",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 A Browse",
+      "type": "encoder",
+      "x": 160.7898,
+      "y": 23.9807,
+      "w": 20.7642,
+      "h": 20.7642,
+      "label": "",
+      "press": "S4 A Browse press",
+      "style": "grip",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 20.7642,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.2509
+    },
+    {
+      "id": "S4 A Preview",
+      "type": "button",
+      "x": 140.558,
+      "y": 16.3505,
+      "w": 9.0511,
+      "h": 9.2653,
+      "label": "▶",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Preview",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0511,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9912
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 A Favorite",
+      "type": "button",
+      "x": 140.558,
+      "y": 29.9759,
+      "w": 9.0511,
+      "h": 9.2653,
+      "label": "★",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Favorite",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0511,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9912
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 A Playlist",
+      "type": "button",
+      "x": 140.558,
+      "y": 43.6013,
+      "w": 9.0511,
+      "h": 9.2653,
+      "label": "≡",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Playlist",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0511,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9912
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 A View",
+      "type": "button",
+      "x": 160.7898,
+      "y": 44.1463,
+      "w": 21.2967,
+      "h": 9.2653,
+      "label": "VIEW",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "View",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 21.2967,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.8722,
+        "spread": 2.0384
+      },
+      "thickness": 2.7024
+    },
+    {
+      "id": "S4 A jog",
+      "type": "jog",
+      "x": 91.0432,
+      "y": 130.8039,
+      "w": 149.609,
+      "h": 149.609,
+      "label": "",
+      "deck": "A",
+      "press": "S4 A jog touch",
+      "material": "metal",
+      "degreesPerTick": 0.125,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 149.609,
+        "h": 149.609,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.828
+    },
+    {
+      "id": "S4 A Flux",
+      "type": "button",
+      "x": 29.2829,
+      "y": 66.492,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "FLX",
+      "style": "round",
+      "color": "#fa5350",
+      "deck": "A",
+      "name": "Flux",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 A Reverse",
+      "type": "button",
+      "x": 17.0373,
+      "y": 81.2074,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "REV",
+      "style": "round",
+      "color": "#fa5350",
+      "deck": "A",
+      "name": "Reverse",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 A Turntable",
+      "type": "button",
+      "x": 11.7132,
+      "y": 172.2251,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "TT",
+      "style": "round",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Turntable",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 A Grid",
+      "type": "button",
+      "x": 21.8291,
+      "y": 188.5756,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "GRD",
+      "style": "round",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Grid",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 A Jog mode",
+      "type": "button",
+      "x": 36.2043,
+      "y": 202.201,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "JOG",
+      "style": "round",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Jog mode",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 A Master",
+      "type": "button",
+      "x": 160.7898,
+      "y": 196.2058,
+      "w": 20.7642,
+      "h": 9.8103,
+      "label": "MASTER",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Master",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 A Sync",
+      "type": "button",
+      "x": 160.7898,
+      "y": 209.2862,
+      "w": 20.7642,
+      "h": 9.8103,
+      "label": "SYNC",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Sync",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 A Tempo",
+      "type": "fader",
+      "x": 160.7898,
+      "y": 274.6881,
+      "w": 23.9587,
+      "h": 97.5579,
+      "label": "",
+      "style": "",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 97.5579,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 19.4065,
+        "h": 9.975
+      },
+      "travel": 78.0463,
+      "thickness": 11.2354,
+      "led": {
+        "x": -10.5,
+        "y": 0,
+        "w": 2,
+        "h": 2,
+        "spread": 1.5
+      }
+    },
+    {
+      "id": "S4 A Deck A",
+      "type": "button",
+      "x": 17.5697,
+      "y": 230.5418,
+      "w": 11.1807,
+      "h": 10.9003,
+      "label": "A",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Deck A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.1807,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.3981
+      },
+      "thickness": 3.4562
+    },
+    {
+      "id": "S4 A Deck C",
+      "type": "button",
+      "x": 31.4126,
+      "y": 230.5418,
+      "w": 11.1807,
+      "h": 10.9003,
+      "label": "C",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "A",
+      "name": "Deck C",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.1807,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.3981
+      },
+      "thickness": 3.4562
+    },
+    {
+      "id": "S4 A Shift",
+      "type": "button",
+      "x": 24.4912,
+      "y": 247.9823,
+      "w": 26.0884,
+      "h": 11.4453,
+      "label": "SHIFT",
+      "style": "strip",
+      "color": "#ccd0d4",
+      "deck": "A",
+      "name": "Shift",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 26.0884,
+        "h": 11.4453,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.548,
+        "spread": 2.518
+      },
+      "thickness": 3.3382
+    },
+    {
+      "id": "S4 A Move",
+      "type": "encoder",
+      "x": 57.501,
+      "y": 239.2621,
+      "w": 19.6994,
+      "h": 19.6994,
+      "label": "",
+      "press": "S4 A Move press",
+      "style": "grip",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.6994,
+        "h": 19.6994,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 11.6226
+    },
+    {
+      "id": "S4 A Loop",
+      "type": "encoder",
+      "x": 129.3772,
+      "y": 239.2621,
+      "w": 19.6994,
+      "h": 19.6994,
+      "label": "",
+      "press": "S4 A Loop press",
+      "style": "grip",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.6994,
+        "h": 19.6994,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 11.6226
+    },
+    {
+      "id": "S4 A screen",
+      "type": "display",
+      "x": 93.7053,
+      "y": 238.717,
+      "w": 50.0472,
+      "h": 36.5161,
+      "label": "DECK A    /    JOG",
+      "sources": [
+        "S4 A jog"
+      ],
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 50.0472,
+        "h": 36.5161,
+        "shape": "rect"
+      },
+      "thickness": 1
+    },
+    {
+      "id": "S4 A Cue",
+      "type": "button",
+      "x": 23.9587,
+      "y": 280.6833,
+      "w": 25.0236,
+      "h": 25.6158,
+      "label": "CUE",
+      "style": "border",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Cue",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0236,
+        "h": 25.6158,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5052
+      },
+      "thickness": 7.8594
+    },
+    {
+      "id": "S4 A Play",
+      "type": "button",
+      "x": 23.9587,
+      "y": 313.9293,
+      "w": 25.0236,
+      "h": 25.6158,
+      "label": "▶ II",
+      "style": "border",
+      "color": "#87ec64",
+      "deck": "A",
+      "name": "Play",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0236,
+        "h": 25.6158,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5052
+      },
+      "thickness": 7.8594
+    },
+    {
+      "id": "S4 A Hotcues",
+      "type": "button",
+      "x": 58.0334,
+      "y": 273.5981,
+      "w": 21.2967,
+      "h": 10.9003,
+      "label": "HOTCUES",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Hotcues",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 21.2967,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.3981
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 A Record",
+      "type": "button",
+      "x": 76.1356,
+      "y": 273.5981,
+      "w": 10.1159,
+      "h": 10.9003,
+      "label": "●",
+      "style": "strip",
+      "color": "#fa5350",
+      "deck": "A",
+      "name": "Record",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.1159,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.2255
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 A Samples",
+      "type": "button",
+      "x": 93.7053,
+      "y": 273.5981,
+      "w": 20.7642,
+      "h": 10.9003,
+      "label": "SAMPLES",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Samples",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.3981
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 A Mute",
+      "type": "button",
+      "x": 111.275,
+      "y": 273.5981,
+      "w": 10.1159,
+      "h": 10.9003,
+      "label": "M",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Mute",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.1159,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.2255
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 A Stems",
+      "type": "button",
+      "x": 129.9096,
+      "y": 273.5981,
+      "w": 23.4263,
+      "h": 10.9003,
+      "label": "STEMS",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "name": "Stems",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.4263,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.3981
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 A pad 1",
+      "type": "pad",
+      "x": 58.0334,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "1",
+      "deck": "A",
+      "color": "#eeeaff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 2",
+      "type": "pad",
+      "x": 81.9921,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "2",
+      "deck": "A",
+      "color": "#50d0ff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 3",
+      "type": "pad",
+      "x": 105.9509,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "3",
+      "deck": "A",
+      "color": "#4feba1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 4",
+      "type": "pad",
+      "x": 129.9096,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "4",
+      "deck": "A",
+      "color": "#387ff4",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 5",
+      "type": "pad",
+      "x": 58.0334,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "5",
+      "deck": "A",
+      "color": "#eeeaff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 6",
+      "type": "pad",
+      "x": 81.9921,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "6",
+      "deck": "A",
+      "color": "#50d0ff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 7",
+      "type": "pad",
+      "x": 105.9509,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "7",
+      "deck": "A",
+      "color": "#4feba1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 A pad 8",
+      "type": "pad",
+      "x": 129.9096,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "8",
+      "deck": "A",
+      "color": "#387ff4",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B FX knob 1",
+      "type": "knob",
+      "x": 383.8723,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 B FX button 1",
+      "type": "button",
+      "x": 383.8723,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "ON",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 B FX knob 2",
+      "type": "knob",
+      "x": 414.22,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 B FX button 2",
+      "type": "button",
+      "x": 414.22,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "1",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 B FX knob 3",
+      "type": "knob",
+      "x": 444.5678,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 B FX button 3",
+      "type": "button",
+      "x": 444.5678,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "2",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 B FX knob 4",
+      "type": "knob",
+      "x": 474.9155,
+      "y": 26.1608,
+      "w": 17.0373,
+      "h": 17.0373,
+      "label": "",
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.0373,
+        "h": 17.0373,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 16.0151
+    },
+    {
+      "id": "S4 B FX button 4",
+      "type": "button",
+      "x": 474.9155,
+      "y": 44.1463,
+      "w": 22.8939,
+      "h": 8.7203,
+      "label": "3",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 8.7203,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.7033,
+        "spread": 1.9185
+      },
+      "thickness": 2.5434
+    },
+    {
+      "id": "S4 B Browse",
+      "type": "encoder",
+      "x": 522.3006,
+      "y": 23.9807,
+      "w": 20.7642,
+      "h": 20.7642,
+      "label": "",
+      "press": "S4 B Browse press",
+      "style": "grip",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 20.7642,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.2509
+    },
+    {
+      "id": "S4 B Preview",
+      "type": "button",
+      "x": 502.0688,
+      "y": 16.3505,
+      "w": 9.0511,
+      "h": 9.2653,
+      "label": "▶",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Preview",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0511,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9912
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 B Favorite",
+      "type": "button",
+      "x": 502.0688,
+      "y": 29.9759,
+      "w": 9.0511,
+      "h": 9.2653,
+      "label": "★",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Favorite",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0511,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9912
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 B Playlist",
+      "type": "button",
+      "x": 502.0688,
+      "y": 43.6013,
+      "w": 9.0511,
+      "h": 9.2653,
+      "label": "≡",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Playlist",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0511,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9912
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 B View",
+      "type": "button",
+      "x": 522.3006,
+      "y": 44.1463,
+      "w": 21.2967,
+      "h": 9.2653,
+      "label": "VIEW",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "View",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 21.2967,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.8722,
+        "spread": 2.0384
+      },
+      "thickness": 2.7024
+    },
+    {
+      "id": "S4 B jog",
+      "type": "jog",
+      "x": 452.554,
+      "y": 130.8039,
+      "w": 149.609,
+      "h": 149.609,
+      "label": "",
+      "deck": "B",
+      "press": "S4 B jog touch",
+      "material": "metal",
+      "degreesPerTick": 0.125,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 149.609,
+        "h": 149.609,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.828
+    },
+    {
+      "id": "S4 B Flux",
+      "type": "button",
+      "x": 390.7937,
+      "y": 66.492,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "FLX",
+      "style": "round",
+      "color": "#fa5350",
+      "deck": "B",
+      "name": "Flux",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 B Reverse",
+      "type": "button",
+      "x": 378.5481,
+      "y": 81.2074,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "REV",
+      "style": "round",
+      "color": "#fa5350",
+      "deck": "B",
+      "name": "Reverse",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 B Turntable",
+      "type": "button",
+      "x": 373.224,
+      "y": 172.2251,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "TT",
+      "style": "round",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Turntable",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 B Grid",
+      "type": "button",
+      "x": 383.3399,
+      "y": 188.5756,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "GRD",
+      "style": "round",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Grid",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 B Jog mode",
+      "type": "button",
+      "x": 397.7151,
+      "y": 202.201,
+      "w": 11.7132,
+      "h": 11.7132,
+      "label": "JOG",
+      "style": "round",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Jog mode",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7132,
+        "h": 11.7132,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5769
+      },
+      "thickness": 3.4451
+    },
+    {
+      "id": "S4 B Master",
+      "type": "button",
+      "x": 522.3006,
+      "y": 196.2058,
+      "w": 20.7642,
+      "h": 9.8103,
+      "label": "MASTER",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Master",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 B Sync",
+      "type": "button",
+      "x": 522.3006,
+      "y": 209.2862,
+      "w": 20.7642,
+      "h": 9.8103,
+      "label": "SYNC",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Sync",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 B Tempo",
+      "type": "fader",
+      "x": 522.3006,
+      "y": 274.6881,
+      "w": 23.9587,
+      "h": 97.5579,
+      "label": "",
+      "style": "",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 97.5579,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 19.4065,
+        "h": 9.975
+      },
+      "travel": 78.0463,
+      "thickness": 11.2354,
+      "led": {
+        "x": -10.5,
+        "y": 0,
+        "w": 2,
+        "h": 2,
+        "spread": 1.5
+      }
+    },
+    {
+      "id": "S4 B Deck B",
+      "type": "button",
+      "x": 379.0806,
+      "y": 230.5418,
+      "w": 11.1807,
+      "h": 10.9003,
+      "label": "B",
+      "style": "solid",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Deck B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.1807,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.3981
+      },
+      "thickness": 3.4562
+    },
+    {
+      "id": "S4 B Deck D",
+      "type": "button",
+      "x": 392.9234,
+      "y": 230.5418,
+      "w": 11.1807,
+      "h": 10.9003,
+      "label": "D",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "B",
+      "name": "Deck D",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.1807,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.3981
+      },
+      "thickness": 3.4562
+    },
+    {
+      "id": "S4 B Shift",
+      "type": "button",
+      "x": 386.002,
+      "y": 247.9823,
+      "w": 26.0884,
+      "h": 11.4453,
+      "label": "SHIFT",
+      "style": "strip",
+      "color": "#ccd0d4",
+      "deck": "B",
+      "name": "Shift",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 26.0884,
+        "h": 11.4453,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.548,
+        "spread": 2.518
+      },
+      "thickness": 3.3382
+    },
+    {
+      "id": "S4 B Move",
+      "type": "encoder",
+      "x": 419.0118,
+      "y": 239.2621,
+      "w": 19.6994,
+      "h": 19.6994,
+      "label": "",
+      "press": "S4 B Move press",
+      "style": "grip",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.6994,
+        "h": 19.6994,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 11.6226
+    },
+    {
+      "id": "S4 B Loop",
+      "type": "encoder",
+      "x": 490.888,
+      "y": 239.2621,
+      "w": 19.6994,
+      "h": 19.6994,
+      "label": "",
+      "press": "S4 B Loop press",
+      "style": "grip",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.6994,
+        "h": 19.6994,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 11.6226
+    },
+    {
+      "id": "S4 B screen",
+      "type": "display",
+      "x": 455.2161,
+      "y": 238.717,
+      "w": 50.0472,
+      "h": 36.5161,
+      "label": "DECK B    /    JOG",
+      "sources": [
+        "S4 B jog"
+      ],
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 50.0472,
+        "h": 36.5161,
+        "shape": "rect"
+      },
+      "thickness": 1
+    },
+    {
+      "id": "S4 B Cue",
+      "type": "button",
+      "x": 385.4695,
+      "y": 280.6833,
+      "w": 25.0236,
+      "h": 25.6158,
+      "label": "CUE",
+      "style": "border",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Cue",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0236,
+        "h": 25.6158,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5052
+      },
+      "thickness": 7.8594
+    },
+    {
+      "id": "S4 B Play",
+      "type": "button",
+      "x": 385.4695,
+      "y": 313.9293,
+      "w": 25.0236,
+      "h": 25.6158,
+      "label": "▶ II",
+      "style": "border",
+      "color": "#87ec64",
+      "deck": "B",
+      "name": "Play",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0236,
+        "h": 25.6158,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5052
+      },
+      "thickness": 7.8594
+    },
+    {
+      "id": "S4 B Hotcues",
+      "type": "button",
+      "x": 419.5442,
+      "y": 273.5981,
+      "w": 21.2967,
+      "h": 10.9003,
+      "label": "HOTCUES",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Hotcues",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 21.2967,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.3981
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 B Record",
+      "type": "button",
+      "x": 437.6464,
+      "y": 273.5981,
+      "w": 10.1159,
+      "h": 10.9003,
+      "label": "●",
+      "style": "strip",
+      "color": "#fa5350",
+      "deck": "B",
+      "name": "Record",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.1159,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.2255
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 B Samples",
+      "type": "button",
+      "x": 455.2161,
+      "y": 273.5981,
+      "w": 20.7642,
+      "h": 10.9003,
+      "label": "SAMPLES",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Samples",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.3981
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 B Mute",
+      "type": "button",
+      "x": 472.7859,
+      "y": 273.5981,
+      "w": 10.1159,
+      "h": 10.9003,
+      "label": "M",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Mute",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.1159,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.2255
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 B Stems",
+      "type": "button",
+      "x": 491.4204,
+      "y": 273.5981,
+      "w": 23.4263,
+      "h": 10.9003,
+      "label": "STEMS",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "name": "Stems",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.4263,
+        "h": 10.9003,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.3791,
+        "spread": 2.3981
+      },
+      "thickness": 3.1793
+    },
+    {
+      "id": "S4 B pad 1",
+      "type": "pad",
+      "x": 419.5442,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "1",
+      "deck": "B",
+      "color": "#eeeaff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 2",
+      "type": "pad",
+      "x": 443.5029,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "2",
+      "deck": "B",
+      "color": "#50d0ff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 3",
+      "type": "pad",
+      "x": 467.4617,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "3",
+      "deck": "B",
+      "color": "#4feba1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 4",
+      "type": "pad",
+      "x": 491.4204,
+      "y": 295.9437,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "4",
+      "deck": "B",
+      "color": "#387ff4",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 5",
+      "type": "pad",
+      "x": 419.5442,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "5",
+      "deck": "B",
+      "color": "#eeeaff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 6",
+      "type": "pad",
+      "x": 443.5029,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "6",
+      "deck": "B",
+      "color": "#50d0ff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 7",
+      "type": "pad",
+      "x": 467.4617,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "7",
+      "deck": "B",
+      "color": "#4feba1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 B pad 8",
+      "type": "pad",
+      "x": 491.4204,
+      "y": 318.2894,
+      "w": 20.7642,
+      "h": 19.0756,
+      "label": "8",
+      "deck": "B",
+      "color": "#387ff4",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 20.7642,
+        "h": 19.0756,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.1966
+      },
+      "thickness": 4.9455
+    },
+    {
+      "id": "S4 C Gain",
+      "type": "knob",
+      "x": 208.1749,
+      "y": 17.9855,
+      "w": 14.9077,
+      "h": 14.9077,
+      "label": "",
+      "style": "barrel",
+      "deck": "C",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.9077,
+        "h": 14.9077,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.0132
+    },
+    {
+      "id": "S4 C Gain press",
+      "type": "button",
+      "x": 192.7348,
+      "y": 21.2556,
+      "w": 8.5187,
+      "h": 7.6302,
+      "label": "EXT",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "C",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 7.6302,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.3654,
+        "spread": 1.6786
+      },
+      "thickness": 2.2255
+    },
+    {
+      "id": "S4 C FX assign 1",
+      "type": "button",
+      "x": 192.7348,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "1",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "C",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 C FX assign 2",
+      "type": "button",
+      "x": 208.7073,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "2",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "C",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 C EQ HI",
+      "type": "knob",
+      "x": 200.721,
+      "y": 63.7669,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "HI",
+      "style": "barrel",
+      "deck": "C",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 C EQ MID",
+      "type": "knob",
+      "x": 200.721,
+      "y": 94.8328,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "MID",
+      "style": "barrel",
+      "deck": "C",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 C EQ LOW",
+      "type": "knob",
+      "x": 200.721,
+      "y": 125.8987,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "LOW",
+      "style": "barrel",
+      "deck": "C",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 C Mixer FX",
+      "type": "knob",
+      "x": 200.721,
+      "y": 166.2299,
+      "w": 19.167,
+      "h": 19.167,
+      "label": "",
+      "style": "barrel",
+      "material": "metal",
+      "deck": "C",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.167,
+        "h": 19.167,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 18.017
+    },
+    {
+      "id": "S4 C FX on",
+      "type": "button",
+      "x": 200.721,
+      "y": 190.2106,
+      "w": 23.9587,
+      "h": 9.8103,
+      "label": "ON",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "C",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 C Cue monitor",
+      "type": "button",
+      "x": 200.721,
+      "y": 209.8312,
+      "w": 23.9587,
+      "h": 9.2653,
+      "label": "CUE",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "C",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.8722,
+        "spread": 2.0384
+      },
+      "thickness": 2.7024
+    },
+    {
+      "id": "S4 C Volume",
+      "type": "fader",
+      "x": 200.721,
+      "y": 257.7926,
+      "w": 27.6857,
+      "h": 62.6768,
+      "label": "",
+      "style": "",
+      "deck": "C",
+      "initial": 0.7,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 27.6857,
+        "h": 62.6768,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 22.4254,
+        "h": 11.5267
+      },
+      "travel": 50.1414,
+      "thickness": 12.9831
+    },
+    {
+      "id": "S4 A Gain",
+      "type": "knob",
+      "x": 242.2495,
+      "y": 17.9855,
+      "w": 14.9077,
+      "h": 14.9077,
+      "label": "",
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.9077,
+        "h": 14.9077,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.0132
+    },
+    {
+      "id": "S4 A Gain press",
+      "type": "button",
+      "x": 226.8094,
+      "y": 21.2556,
+      "w": 8.5187,
+      "h": 7.6302,
+      "label": "EXT",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 7.6302,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.3654,
+        "spread": 1.6786
+      },
+      "thickness": 2.2255
+    },
+    {
+      "id": "S4 A FX assign 1",
+      "type": "button",
+      "x": 226.8094,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "1",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 A FX assign 2",
+      "type": "button",
+      "x": 242.7819,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "2",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 A EQ HI",
+      "type": "knob",
+      "x": 234.7957,
+      "y": 63.7669,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "HI",
+      "style": "barrel",
+      "deck": "A",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 A EQ MID",
+      "type": "knob",
+      "x": 234.7957,
+      "y": 94.8328,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "MID",
+      "style": "barrel",
+      "deck": "A",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 A EQ LOW",
+      "type": "knob",
+      "x": 234.7957,
+      "y": 125.8987,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "LOW",
+      "style": "barrel",
+      "deck": "A",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 A Mixer FX",
+      "type": "knob",
+      "x": 234.7957,
+      "y": 166.2299,
+      "w": 19.167,
+      "h": 19.167,
+      "label": "",
+      "style": "barrel",
+      "material": "metal",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.167,
+        "h": 19.167,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 18.017
+    },
+    {
+      "id": "S4 A FX on",
+      "type": "button",
+      "x": 234.7957,
+      "y": 190.2106,
+      "w": 23.9587,
+      "h": 9.8103,
+      "label": "ON",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 A Cue monitor",
+      "type": "button",
+      "x": 234.7957,
+      "y": 209.8312,
+      "w": 23.9587,
+      "h": 9.2653,
+      "label": "CUE",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.8722,
+        "spread": 2.0384
+      },
+      "thickness": 2.7024
+    },
+    {
+      "id": "S4 A Volume",
+      "type": "fader",
+      "x": 234.7957,
+      "y": 257.7926,
+      "w": 27.6857,
+      "h": 62.6768,
+      "label": "",
+      "style": "",
+      "deck": "A",
+      "initial": 0.7,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 27.6857,
+        "h": 62.6768,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 22.4254,
+        "h": 11.5267
+      },
+      "travel": 50.1414,
+      "thickness": 12.9831
+    },
+    {
+      "id": "S4 B Gain",
+      "type": "knob",
+      "x": 276.3242,
+      "y": 17.9855,
+      "w": 14.9077,
+      "h": 14.9077,
+      "label": "",
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.9077,
+        "h": 14.9077,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.0132
+    },
+    {
+      "id": "S4 B Gain press",
+      "type": "button",
+      "x": 260.8841,
+      "y": 21.2556,
+      "w": 8.5187,
+      "h": 7.6302,
+      "label": "EXT",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 7.6302,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.3654,
+        "spread": 1.6786
+      },
+      "thickness": 2.2255
+    },
+    {
+      "id": "S4 B FX assign 1",
+      "type": "button",
+      "x": 260.8841,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "1",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 B FX assign 2",
+      "type": "button",
+      "x": 276.8566,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "2",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 B EQ HI",
+      "type": "knob",
+      "x": 268.8703,
+      "y": 63.7669,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "HI",
+      "style": "barrel",
+      "deck": "B",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 B EQ MID",
+      "type": "knob",
+      "x": 268.8703,
+      "y": 94.8328,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "MID",
+      "style": "barrel",
+      "deck": "B",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 B EQ LOW",
+      "type": "knob",
+      "x": 268.8703,
+      "y": 125.8987,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "LOW",
+      "style": "barrel",
+      "deck": "B",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 B Mixer FX",
+      "type": "knob",
+      "x": 268.8703,
+      "y": 166.2299,
+      "w": 19.167,
+      "h": 19.167,
+      "label": "",
+      "style": "barrel",
+      "material": "metal",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.167,
+        "h": 19.167,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 18.017
+    },
+    {
+      "id": "S4 B FX on",
+      "type": "button",
+      "x": 268.8703,
+      "y": 190.2106,
+      "w": 23.9587,
+      "h": 9.8103,
+      "label": "ON",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 B Cue monitor",
+      "type": "button",
+      "x": 268.8703,
+      "y": 209.8312,
+      "w": 23.9587,
+      "h": 9.2653,
+      "label": "CUE",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.8722,
+        "spread": 2.0384
+      },
+      "thickness": 2.7024
+    },
+    {
+      "id": "S4 B Volume",
+      "type": "fader",
+      "x": 268.8703,
+      "y": 257.7926,
+      "w": 27.6857,
+      "h": 62.6768,
+      "label": "",
+      "style": "",
+      "deck": "B",
+      "initial": 0.7,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 27.6857,
+        "h": 62.6768,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 22.4254,
+        "h": 11.5267
+      },
+      "travel": 50.1414,
+      "thickness": 12.9831
+    },
+    {
+      "id": "S4 D Gain",
+      "type": "knob",
+      "x": 310.3988,
+      "y": 17.9855,
+      "w": 14.9077,
+      "h": 14.9077,
+      "label": "",
+      "style": "barrel",
+      "deck": "D",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.9077,
+        "h": 14.9077,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.0132
+    },
+    {
+      "id": "S4 D Gain press",
+      "type": "button",
+      "x": 294.9587,
+      "y": 21.2556,
+      "w": 8.5187,
+      "h": 7.6302,
+      "label": "EXT",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "D",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 7.6302,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.3654,
+        "spread": 1.6786
+      },
+      "thickness": 2.2255
+    },
+    {
+      "id": "S4 D FX assign 1",
+      "type": "button",
+      "x": 294.9587,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "1",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "D",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 D FX assign 2",
+      "type": "button",
+      "x": 310.9312,
+      "y": 40.3312,
+      "w": 9.5835,
+      "h": 9.2653,
+      "label": "2",
+      "style": "solid",
+      "color": "#ffb54a",
+      "deck": "D",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.5835,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 D EQ HI",
+      "type": "knob",
+      "x": 302.945,
+      "y": 63.7669,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "HI",
+      "style": "barrel",
+      "deck": "D",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 D EQ MID",
+      "type": "knob",
+      "x": 302.945,
+      "y": 94.8328,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "MID",
+      "style": "barrel",
+      "deck": "D",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 D EQ LOW",
+      "type": "knob",
+      "x": 302.945,
+      "y": 125.8987,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "LOW",
+      "style": "barrel",
+      "deck": "D",
+      "below": true,
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 D Mixer FX",
+      "type": "knob",
+      "x": 302.945,
+      "y": 166.2299,
+      "w": 19.167,
+      "h": 19.167,
+      "label": "",
+      "style": "barrel",
+      "material": "metal",
+      "deck": "D",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.167,
+        "h": 19.167,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 18.017
+    },
+    {
+      "id": "S4 D FX on",
+      "type": "button",
+      "x": 302.945,
+      "y": 190.2106,
+      "w": 23.9587,
+      "h": 9.8103,
+      "label": "ON",
+      "style": "strip",
+      "color": "#46caff",
+      "deck": "D",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "S4 D Cue monitor",
+      "type": "button",
+      "x": 302.945,
+      "y": 209.8312,
+      "w": 23.9587,
+      "h": 9.2653,
+      "label": "CUE",
+      "style": "strip",
+      "color": "#ffb54a",
+      "deck": "D",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.9587,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 2.8722,
+        "spread": 2.0384
+      },
+      "thickness": 2.7024
+    },
+    {
+      "id": "S4 D Volume",
+      "type": "fader",
+      "x": 302.945,
+      "y": 257.7926,
+      "w": 27.6857,
+      "h": 62.6768,
+      "label": "",
+      "style": "",
+      "deck": "D",
+      "initial": 0.7,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 27.6857,
+        "h": 62.6768,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 22.4254,
+        "h": 11.5267
+      },
+      "travel": 50.1414,
+      "thickness": 12.9831
+    },
+    {
+      "id": "S4 MASTER",
+      "type": "knob",
+      "x": 341.8114,
+      "y": 17.9855,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "",
+      "style": "barrel",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 BOOTH",
+      "type": "knob",
+      "x": 341.8114,
+      "y": 125.8987,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "",
+      "style": "barrel",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 MIX",
+      "type": "knob",
+      "x": 341.8114,
+      "y": 220.7315,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "",
+      "style": "barrel",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 VOL",
+      "type": "knob",
+      "x": 341.8114,
+      "y": 255.6125,
+      "w": 15.9725,
+      "h": 15.9725,
+      "label": "",
+      "style": "barrel",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9725,
+        "h": 15.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0141
+    },
+    {
+      "id": "S4 Quantize",
+      "type": "button",
+      "x": 341.8114,
+      "y": 40.3312,
+      "w": 22.8939,
+      "h": 9.8103,
+      "label": "QUANT",
+      "style": "strip",
+      "color": "#ffb54a",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 9.8103,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.0412,
+        "spread": 2.1583
+      },
+      "thickness": 2.8613
+    },
+    {
+      "id": "meter.L",
+      "type": "meter",
+      "x": 334.89,
+      "y": 79.5723,
+      "w": 6.389,
+      "h": 50.1415,
+      "label": "L",
+      "segments": 9,
+      "side": "left",
+      "previewOnly": true,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 6.389,
+        "h": 50.1415,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4056
+      },
+      "thickness": 1
+    },
+    {
+      "id": "meter.R",
+      "type": "meter",
+      "x": 348.7328,
+      "y": 79.5723,
+      "w": 6.389,
+      "h": 50.1415,
+      "label": "R",
+      "segments": 9,
+      "side": "right",
+      "previewOnly": true,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 6.389,
+        "h": 50.1415,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4056
+      },
+      "thickness": 1
+    },
+    {
+      "id": "S4 select FX 1",
+      "type": "button",
+      "x": 335.4224,
+      "y": 159.6897,
+      "w": 8.5187,
+      "h": 9.2653,
+      "label": "1",
+      "style": "solid",
+      "color": "#fa5350",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8741
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 select FX 2",
+      "type": "button",
+      "x": 348.7328,
+      "y": 159.6897,
+      "w": 8.5187,
+      "h": 9.2653,
+      "label": "2",
+      "style": "solid",
+      "color": "#87ec64",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8741
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 select FX 3",
+      "type": "button",
+      "x": 335.4224,
+      "y": 174.4051,
+      "w": 8.5187,
+      "h": 9.2653,
+      "label": "3",
+      "style": "solid",
+      "color": "#46caff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8741
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 select FX 4",
+      "type": "button",
+      "x": 348.7328,
+      "y": 174.4051,
+      "w": 8.5187,
+      "h": 9.2653,
+      "label": "4",
+      "style": "solid",
+      "color": "#ffb54a",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.5187,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8741
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 select FX 5",
+      "type": "button",
+      "x": 341.8114,
+      "y": 189.1206,
+      "w": 22.8939,
+      "h": 9.2653,
+      "label": "FILTER",
+      "style": "solid",
+      "color": "#46caff",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.8939,
+        "h": 9.2653,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.0384
+      },
+      "thickness": 2.9378
+    },
+    {
+      "id": "S4 Crossfader",
+      "type": "crossfader",
+      "x": 253.4303,
+      "y": 315.0193,
+      "w": 59.6306,
+      "h": 23.9807,
+      "label": "",
+      "style": "",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 59.6306,
+        "h": 23.9807,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 11.833,
+        "h": 23.0215
+      },
+      "travel": 45.9156,
+      "thickness": 13.3282
+    },
+    {
+      "id": "level.A",
+      "type": "meter",
+      "x": 221.4853,
+      "y": 94.2878,
+      "w": 3.7269,
+      "h": 77.9373,
+      "label": "",
+      "name": "Channel A level",
+      "segments": 14,
+      "side": "left",
+      "thresholdsDb": [
+        -48,
+        -42,
+        -36,
+        -30,
+        -26,
+        -22,
+        -18,
+        -15,
+        -12,
+        -9,
+        -6,
+        -4,
+        -2,
+        -0.5
+      ],
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 3.7269,
+        "h": 77.9373,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 0.8199
+      },
+      "thickness": 1
+    },
+    {
+      "id": "level.B",
+      "type": "meter",
+      "x": 255.5599,
+      "y": 94.2878,
+      "w": 3.7269,
+      "h": 77.9373,
+      "label": "",
+      "name": "Channel B level",
+      "segments": 14,
+      "side": "right",
+      "thresholdsDb": [
+        -48,
+        -42,
+        -36,
+        -30,
+        -26,
+        -22,
+        -18,
+        -15,
+        -12,
+        -9,
+        -6,
+        -4,
+        -2,
+        -0.5
+      ],
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 3.7269,
+        "h": 77.9373,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 0.8199
+      },
+      "thickness": 1
+    }
+  ],
+  "print": [
+    {
+      "type": "text",
+      "x": 39.3988,
+      "y": 5.4502,
+      "w": 76.668,
+      "size": 5.8566,
+      "text": "TRAKTOR KONTROL S4",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 503.1336,
+      "y": 5.4502,
+      "w": 73.4735,
+      "size": 4.2593,
+      "text": "NATIVE INSTRUMENTS",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "panel",
+      "x": 271.0,
+      "y": 167.3199,
+      "w": 181.0216,
+      "h": 330.8248,
+      "color": "#1b1d20",
+      "style": ""
+    },
+    {
+      "type": "line",
+      "x": 180.4892,
+      "y": 3.8151,
+      "w": 0.0,
+      "h": 325.9196,
+      "color": "#6a6a6b"
+    },
+    {
+      "type": "line",
+      "x": 322.6444,
+      "y": 3.8151,
+      "w": 0.0,
+      "h": 325.9196,
+      "color": "#6a6a6b"
+    },
+    {
+      "type": "line",
+      "x": 361.5108,
+      "y": 3.8151,
+      "w": 0.0,
+      "h": 325.9196,
+      "color": "#6a6a6b"
+    },
+    {
+      "type": "line",
+      "x": 180.4892,
+      "y": 146.0643,
+      "w": 181.0216,
+      "h": 0.0,
+      "color": "#6a6a6b"
+    },
+    {
+      "type": "line",
+      "x": 180.4892,
+      "y": 200.5659,
+      "w": 181.0216,
+      "h": 0.0,
+      "color": "#6a6a6b"
+    },
+    {
+      "type": "panel",
+      "x": 68.1493,
+      "y": 30.5209,
+      "w": 116.0668,
+      "h": 37.0611,
+      "color": "#343538",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 99.2957,
+      "y": 14.7154,
+      "w": 17.0373,
+      "size": 3.7269,
+      "text": "FX 1",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 13.5766,
+      "y": 58.8617,
+      "w": 22.8939,
+      "size": 3.1945,
+      "text": "TRANSPORT",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 150.6739,
+      "y": 63.7669,
+      "w": 35.6719,
+      "size": 3.7269,
+      "text": "HAPTIC DRIVE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 150.6739,
+      "y": 68.672,
+      "w": 29.2829,
+      "size": 3.1945,
+      "text": "JOG WHEEL",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 14.9077,
+      "y": 201.6559,
+      "w": 18.1022,
+      "size": 3.1945,
+      "text": "MODE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 160.7898,
+      "y": 218.0064,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "TEMPO",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "panel",
+      "x": 73.4735,
+      "y": 238.717,
+      "w": 140.558,
+      "h": 49.0514,
+      "color": "#242529",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 24.4912,
+      "y": 220.1865,
+      "w": 39.9312,
+      "size": 3.7269,
+      "text": "DECK SELECT",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 57.501,
+      "y": 255.0675,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "MOVE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 129.3772,
+      "y": 255.0675,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "LOOP",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 93.7053,
+      "y": 282.0458,
+      "w": 40.9961,
+      "size": 3.1945,
+      "text": "PAD MODE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "panel",
+      "x": 429.6601,
+      "y": 30.5209,
+      "w": 116.0668,
+      "h": 37.0611,
+      "color": "#343538",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 460.8065,
+      "y": 14.7154,
+      "w": 17.0373,
+      "size": 3.7269,
+      "text": "FX 2",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 375.0874,
+      "y": 58.8617,
+      "w": 22.8939,
+      "size": 3.1945,
+      "text": "TRANSPORT",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 512.1847,
+      "y": 63.7669,
+      "w": 35.6719,
+      "size": 3.7269,
+      "text": "HAPTIC DRIVE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 512.1847,
+      "y": 68.672,
+      "w": 29.2829,
+      "size": 3.1945,
+      "text": "JOG WHEEL",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 376.4185,
+      "y": 201.6559,
+      "w": 18.1022,
+      "size": 3.1945,
+      "text": "MODE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 522.3006,
+      "y": 218.0064,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "TEMPO",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "panel",
+      "x": 434.9843,
+      "y": 238.717,
+      "w": 140.558,
+      "h": 49.0514,
+      "color": "#242529",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 386.002,
+      "y": 220.1865,
+      "w": 39.9312,
+      "size": 3.7269,
+      "text": "DECK SELECT",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 419.0118,
+      "y": 255.0675,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "MOVE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 490.888,
+      "y": 255.0675,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "LOOP",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 455.2161,
+      "y": 282.0458,
+      "w": 40.9961,
+      "size": 3.1945,
+      "text": "PAD MODE",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 208.1749,
+      "y": 29.9759,
+      "w": 27.6857,
+      "size": 3.1945,
+      "text": "GAIN",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 200.721,
+      "y": 40.3312,
+      "w": 5.8566,
+      "size": 3.1945,
+      "text": "FX",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 200.721,
+      "y": 223.4566,
+      "w": 24.4912,
+      "size": 5.8566,
+      "text": "—  C  —",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 58.3167,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 64.8569,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 71.3971,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 77.9373,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 84.4775,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 91.0177,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 97.5579,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 104.0981,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 110.6383,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 117.1785,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 123.7186,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 187.4106,
+      "y": 130.2588,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 242.2495,
+      "y": 29.9759,
+      "w": 27.6857,
+      "size": 3.1945,
+      "text": "GAIN",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 234.7957,
+      "y": 40.3312,
+      "w": 5.8566,
+      "size": 3.1945,
+      "text": "FX",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 234.7957,
+      "y": 223.4566,
+      "w": 24.4912,
+      "size": 5.8566,
+      "text": "—  A  —",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 276.3242,
+      "y": 29.9759,
+      "w": 27.6857,
+      "size": 3.1945,
+      "text": "GAIN",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 268.8703,
+      "y": 40.3312,
+      "w": 5.8566,
+      "size": 3.1945,
+      "text": "FX",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 268.8703,
+      "y": 223.4566,
+      "w": 24.4912,
+      "size": 5.8566,
+      "text": "—  B  —",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 310.3988,
+      "y": 29.9759,
+      "w": 27.6857,
+      "size": 3.1945,
+      "text": "GAIN",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 302.945,
+      "y": 40.3312,
+      "w": 5.8566,
+      "size": 3.1945,
+      "text": "FX",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 302.945,
+      "y": 223.4566,
+      "w": 24.4912,
+      "size": 5.8566,
+      "text": "—  D  —",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 58.3167,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 64.8569,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 71.3971,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 77.9373,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 84.4775,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 91.0177,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 97.5579,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 104.0981,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 110.6383,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 117.1785,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 123.7186,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 289.6346,
+      "y": 130.2588,
+      "w": 1.5972,
+      "h": 4.9051,
+      "color": "#111314",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 341.8114,
+      "y": 29.9759,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "MASTER",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 341.8114,
+      "y": 137.8891,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "BOOTH",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 341.8114,
+      "y": 232.7219,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "MIX",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 341.8114,
+      "y": 267.6029,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "VOL",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 341.8114,
+      "y": 49.0514,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "LEVEL",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 341.8114,
+      "y": 150.4244,
+      "w": 27.6857,
+      "size": 3.7269,
+      "text": "FX SELECT",
+      "color": "#d4d5d5"
+    },
+    {
+      "type": "text",
+      "x": 253.4303,
+      "y": 297.5788,
+      "w": 57.501,
+      "size": 3.7269,
+      "text": "CARBON PROTECT",
+      "color": "#d4d5d5"
+    }
+  ],
+  "bake": {
+    "version": 1,
+    "plate": "assets/chassis.png",
+    "masks": {
+      "S4 A FX button 1": "assets/lamp-001.png",
+      "S4 A FX button 2": "assets/lamp-003.png",
+      "S4 A FX button 3": "assets/lamp-005.png",
+      "S4 A FX button 4": "assets/lamp-007.png",
+      "S4 A Preview": "assets/lamp-009.png",
+      "S4 A Favorite": "assets/lamp-010.png",
+      "S4 A Playlist": "assets/lamp-011.png",
+      "S4 A View": "assets/lamp-012.png",
+      "S4 A Flux": "assets/lamp-014.png",
+      "S4 A Reverse": "assets/lamp-015.png",
+      "S4 A Turntable": "assets/lamp-016.png",
+      "S4 A Grid": "assets/lamp-017.png",
+      "S4 A Jog mode": "assets/lamp-018.png",
+      "S4 A Master": "assets/lamp-019.png",
+      "S4 A Sync": "assets/lamp-020.png",
+      "S4 A Tempo": "assets/lamp-021.png",
+      "S4 A Deck A": "assets/lamp-022.png",
+      "S4 A Deck C": "assets/lamp-023.png",
+      "S4 A Shift": "assets/lamp-024.png",
+      "S4 A Cue": "assets/lamp-028.png",
+      "S4 A Play": "assets/lamp-029.png",
+      "S4 A Hotcues": "assets/lamp-030.png",
+      "S4 A Record": "assets/lamp-031.png",
+      "S4 A Samples": "assets/lamp-032.png",
+      "S4 A Mute": "assets/lamp-033.png",
+      "S4 A Stems": "assets/lamp-034.png",
+      "S4 A pad 1": "assets/lamp-035.png",
+      "S4 A pad 2": "assets/lamp-036.png",
+      "S4 A pad 3": "assets/lamp-037.png",
+      "S4 A pad 4": "assets/lamp-038.png",
+      "S4 A pad 5": "assets/lamp-039.png",
+      "S4 A pad 6": "assets/lamp-040.png",
+      "S4 A pad 7": "assets/lamp-041.png",
+      "S4 A pad 8": "assets/lamp-042.png",
+      "S4 B FX button 1": "assets/lamp-044.png",
+      "S4 B FX button 2": "assets/lamp-046.png",
+      "S4 B FX button 3": "assets/lamp-048.png",
+      "S4 B FX button 4": "assets/lamp-050.png",
+      "S4 B Preview": "assets/lamp-052.png",
+      "S4 B Favorite": "assets/lamp-053.png",
+      "S4 B Playlist": "assets/lamp-054.png",
+      "S4 B View": "assets/lamp-055.png",
+      "S4 B Flux": "assets/lamp-057.png",
+      "S4 B Reverse": "assets/lamp-058.png",
+      "S4 B Turntable": "assets/lamp-059.png",
+      "S4 B Grid": "assets/lamp-060.png",
+      "S4 B Jog mode": "assets/lamp-061.png",
+      "S4 B Master": "assets/lamp-062.png",
+      "S4 B Sync": "assets/lamp-063.png",
+      "S4 B Tempo": "assets/lamp-064.png",
+      "S4 B Deck B": "assets/lamp-065.png",
+      "S4 B Deck D": "assets/lamp-066.png",
+      "S4 B Shift": "assets/lamp-067.png",
+      "S4 B Cue": "assets/lamp-071.png",
+      "S4 B Play": "assets/lamp-072.png",
+      "S4 B Hotcues": "assets/lamp-073.png",
+      "S4 B Record": "assets/lamp-074.png",
+      "S4 B Samples": "assets/lamp-075.png",
+      "S4 B Mute": "assets/lamp-076.png",
+      "S4 B Stems": "assets/lamp-077.png",
+      "S4 B pad 1": "assets/lamp-078.png",
+      "S4 B pad 2": "assets/lamp-079.png",
+      "S4 B pad 3": "assets/lamp-080.png",
+      "S4 B pad 4": "assets/lamp-081.png",
+      "S4 B pad 5": "assets/lamp-082.png",
+      "S4 B pad 6": "assets/lamp-083.png",
+      "S4 B pad 7": "assets/lamp-084.png",
+      "S4 B pad 8": "assets/lamp-085.png",
+      "S4 C Gain press": "assets/lamp-087.png",
+      "S4 C FX assign 1": "assets/lamp-088.png",
+      "S4 C FX assign 2": "assets/lamp-089.png",
+      "S4 C FX on": "assets/lamp-094.png",
+      "S4 C Cue monitor": "assets/lamp-095.png",
+      "S4 A Gain press": "assets/lamp-098.png",
+      "S4 A FX assign 1": "assets/lamp-099.png",
+      "S4 A FX assign 2": "assets/lamp-100.png",
+      "S4 A FX on": "assets/lamp-105.png",
+      "S4 A Cue monitor": "assets/lamp-106.png",
+      "S4 B Gain press": "assets/lamp-109.png",
+      "S4 B FX assign 1": "assets/lamp-110.png",
+      "S4 B FX assign 2": "assets/lamp-111.png",
+      "S4 B FX on": "assets/lamp-116.png",
+      "S4 B Cue monitor": "assets/lamp-117.png",
+      "S4 D Gain press": "assets/lamp-120.png",
+      "S4 D FX assign 1": "assets/lamp-121.png",
+      "S4 D FX assign 2": "assets/lamp-122.png",
+      "S4 D FX on": "assets/lamp-127.png",
+      "S4 D Cue monitor": "assets/lamp-128.png",
+      "S4 Quantize": "assets/lamp-134.png",
+      "meter.L": "assets/lamp-135.png",
+      "meter.R": "assets/lamp-136.png",
+      "S4 select FX 1": "assets/lamp-137.png",
+      "S4 select FX 2": "assets/lamp-138.png",
+      "S4 select FX 3": "assets/lamp-139.png",
+      "S4 select FX 4": "assets/lamp-140.png",
+      "S4 select FX 5": "assets/lamp-141.png",
+      "level.A": "assets/lamp-143.png",
+      "level.B": "assets/lamp-144.png"
+    },
+    "bodies": {
+      "S4 A jog": "assets/turntable.png",
+      "S4 B jog": "assets/turntable.png"
+    },
+    "hub": "assets/hub.png"
+  },
+  "hubPrint": [
+    {
+      "color": "#303136",
+      "radius": 64
+    },
+    {
+      "color": "#89888a",
+      "radius": 51
+    },
+    {
+      "color": "#303136",
+      "radius": 43
+    },
+    {
+      "color": "#303136",
+      "width": 18,
+      "points": [
+        [
+          -58,
+          0
+        ],
+        [
+          58,
+          0
+        ]
+      ]
+    },
+    {
+      "color": "#89888a",
+      "width": 7,
+      "points": [
+        [
+          -65,
+          -11
+        ],
+        [
+          -38,
+          -11
+        ],
+        [
+          -27,
+          -22
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          27,
+          -22
+        ],
+        [
+          38,
+          -11
+        ],
+        [
+          65,
+          -11
+        ]
+      ]
+    },
+    {
+      "color": "#89888a",
+      "width": 7,
+      "points": [
+        [
+          -65,
+          11
+        ],
+        [
+          -38,
+          11
+        ],
+        [
+          -27,
+          22
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          27,
+          22
+        ],
+        [
+          38,
+          11
+        ],
+        [
+          65,
+          11
+        ]
+      ]
+    },
+    {
+      "color": "#89888a",
+      "radius": 13
+    }
+  ]
+}

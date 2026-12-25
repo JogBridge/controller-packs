@@ -1,0 +1,291 @@
+{
+  "relativeCc": [
+    {
+      "channel": 1,
+      "number": 33,
+      "mode": "relative64",
+      "source": "MIDI ch1 CC 34"
+    },
+    {
+      "channel": 1,
+      "number": 34,
+      "mode": "relative64",
+      "source": "MIDI ch1 CC 34"
+    },
+    {
+      "channel": 1,
+      "number": 35,
+      "mode": "relative64",
+      "source": "MIDI ch1 CC 34"
+    },
+    {
+      "channel": 1,
+      "number": 41,
+      "mode": "relative64",
+      "source": "MIDI ch1 CC 34"
+    },
+    {
+      "channel": 2,
+      "number": 33,
+      "mode": "relative64",
+      "source": "MIDI ch2 CC 34"
+    },
+    {
+      "channel": 2,
+      "number": 34,
+      "mode": "relative64",
+      "source": "MIDI ch2 CC 34"
+    },
+    {
+      "channel": 2,
+      "number": 35,
+      "mode": "relative64",
+      "source": "MIDI ch2 CC 34"
+    },
+    {
+      "channel": 2,
+      "number": 41,
+      "mode": "relative64",
+      "source": "MIDI ch2 CC 34"
+    },
+    {
+      "channel": 7,
+      "number": 64,
+      "mode": "twos",
+      "source": "MIDI ch7 CC 64"
+    },
+    {
+      "channel": 7,
+      "number": 100,
+      "mode": "twos",
+      "source": "MIDI ch7 CC 64"
+    }
+  ],
+  "ccPairs": [
+    {
+      "channel": 1,
+      "msb": 0,
+      "lsb": 32,
+      "invert": true
+    },
+    {
+      "channel": 1,
+      "msb": 4,
+      "lsb": 36
+    },
+    {
+      "channel": 1,
+      "msb": 7,
+      "lsb": 39
+    },
+    {
+      "channel": 1,
+      "msb": 11,
+      "lsb": 43
+    },
+    {
+      "channel": 1,
+      "msb": 15,
+      "lsb": 47
+    },
+    {
+      "channel": 7,
+      "msb": 23,
+      "lsb": 55
+    },
+    {
+      "channel": 1,
+      "msb": 19,
+      "lsb": 51
+    },
+    {
+      "channel": 2,
+      "msb": 0,
+      "lsb": 32,
+      "invert": true
+    },
+    {
+      "channel": 2,
+      "msb": 4,
+      "lsb": 36
+    },
+    {
+      "channel": 2,
+      "msb": 7,
+      "lsb": 39
+    },
+    {
+      "channel": 2,
+      "msb": 11,
+      "lsb": 43
+    },
+    {
+      "channel": 2,
+      "msb": 15,
+      "lsb": 47
+    },
+    {
+      "channel": 7,
+      "msb": 24,
+      "lsb": 56
+    },
+    {
+      "channel": 2,
+      "msb": 19,
+      "lsb": 51
+    },
+    {
+      "channel": 7,
+      "msb": 31,
+      "lsb": 63
+    },
+    {
+      "channel": 7,
+      "msb": 5,
+      "lsb": 37
+    },
+    {
+      "channel": 7,
+      "msb": 12,
+      "lsb": 44
+    },
+    {
+      "channel": 7,
+      "msb": 13,
+      "lsb": 45
+    },
+    {
+      "channel": 7,
+      "msb": 8,
+      "lsb": 40
+    },
+    {
+      "channel": 5,
+      "msb": 2,
+      "lsb": 34
+    },
+    {
+      "channel": 6,
+      "msb": 2,
+      "lsb": 34,
+      "source": "MIDI ch5 CC 2"
+    }
+  ],
+  "aliases": {
+    "MIDI ch1 note 103": "MIDI ch1 note 54",
+    "MIDI ch8 note 16": "MIDI ch8 note 0",
+    "MIDI ch8 note 32": "MIDI ch8 note 0",
+    "MIDI ch8 note 48": "MIDI ch8 note 0",
+    "MIDI ch8 note 64": "MIDI ch8 note 0",
+    "MIDI ch8 note 80": "MIDI ch8 note 0",
+    "MIDI ch8 note 96": "MIDI ch8 note 0",
+    "MIDI ch8 note 112": "MIDI ch8 note 0",
+    "MIDI ch8 note 17": "MIDI ch8 note 1",
+    "MIDI ch8 note 33": "MIDI ch8 note 1",
+    "MIDI ch8 note 49": "MIDI ch8 note 1",
+    "MIDI ch8 note 65": "MIDI ch8 note 1",
+    "MIDI ch8 note 81": "MIDI ch8 note 1",
+    "MIDI ch8 note 97": "MIDI ch8 note 1",
+    "MIDI ch8 note 113": "MIDI ch8 note 1",
+    "MIDI ch8 note 18": "MIDI ch8 note 2",
+    "MIDI ch8 note 34": "MIDI ch8 note 2",
+    "MIDI ch8 note 50": "MIDI ch8 note 2",
+    "MIDI ch8 note 66": "MIDI ch8 note 2",
+    "MIDI ch8 note 82": "MIDI ch8 note 2",
+    "MIDI ch8 note 98": "MIDI ch8 note 2",
+    "MIDI ch8 note 114": "MIDI ch8 note 2",
+    "MIDI ch8 note 19": "MIDI ch8 note 3",
+    "MIDI ch8 note 35": "MIDI ch8 note 3",
+    "MIDI ch8 note 51": "MIDI ch8 note 3",
+    "MIDI ch8 note 67": "MIDI ch8 note 3",
+    "MIDI ch8 note 83": "MIDI ch8 note 3",
+    "MIDI ch8 note 99": "MIDI ch8 note 3",
+    "MIDI ch8 note 115": "MIDI ch8 note 3",
+    "MIDI ch8 note 20": "MIDI ch8 note 4",
+    "MIDI ch8 note 36": "MIDI ch8 note 4",
+    "MIDI ch8 note 52": "MIDI ch8 note 4",
+    "MIDI ch8 note 68": "MIDI ch8 note 4",
+    "MIDI ch8 note 84": "MIDI ch8 note 4",
+    "MIDI ch8 note 100": "MIDI ch8 note 4",
+    "MIDI ch8 note 116": "MIDI ch8 note 4",
+    "MIDI ch8 note 21": "MIDI ch8 note 5",
+    "MIDI ch8 note 37": "MIDI ch8 note 5",
+    "MIDI ch8 note 53": "MIDI ch8 note 5",
+    "MIDI ch8 note 69": "MIDI ch8 note 5",
+    "MIDI ch8 note 85": "MIDI ch8 note 5",
+    "MIDI ch8 note 101": "MIDI ch8 note 5",
+    "MIDI ch8 note 117": "MIDI ch8 note 5",
+    "MIDI ch8 note 22": "MIDI ch8 note 6",
+    "MIDI ch8 note 38": "MIDI ch8 note 6",
+    "MIDI ch8 note 54": "MIDI ch8 note 6",
+    "MIDI ch8 note 70": "MIDI ch8 note 6",
+    "MIDI ch8 note 86": "MIDI ch8 note 6",
+    "MIDI ch8 note 102": "MIDI ch8 note 6",
+    "MIDI ch8 note 118": "MIDI ch8 note 6",
+    "MIDI ch8 note 23": "MIDI ch8 note 7",
+    "MIDI ch8 note 39": "MIDI ch8 note 7",
+    "MIDI ch8 note 55": "MIDI ch8 note 7",
+    "MIDI ch8 note 71": "MIDI ch8 note 7",
+    "MIDI ch8 note 87": "MIDI ch8 note 7",
+    "MIDI ch8 note 103": "MIDI ch8 note 7",
+    "MIDI ch8 note 119": "MIDI ch8 note 7",
+    "MIDI ch2 note 103": "MIDI ch2 note 54",
+    "MIDI ch10 note 16": "MIDI ch10 note 0",
+    "MIDI ch10 note 32": "MIDI ch10 note 0",
+    "MIDI ch10 note 48": "MIDI ch10 note 0",
+    "MIDI ch10 note 64": "MIDI ch10 note 0",
+    "MIDI ch10 note 80": "MIDI ch10 note 0",
+    "MIDI ch10 note 96": "MIDI ch10 note 0",
+    "MIDI ch10 note 112": "MIDI ch10 note 0",
+    "MIDI ch10 note 17": "MIDI ch10 note 1",
+    "MIDI ch10 note 33": "MIDI ch10 note 1",
+    "MIDI ch10 note 49": "MIDI ch10 note 1",
+    "MIDI ch10 note 65": "MIDI ch10 note 1",
+    "MIDI ch10 note 81": "MIDI ch10 note 1",
+    "MIDI ch10 note 97": "MIDI ch10 note 1",
+    "MIDI ch10 note 113": "MIDI ch10 note 1",
+    "MIDI ch10 note 18": "MIDI ch10 note 2",
+    "MIDI ch10 note 34": "MIDI ch10 note 2",
+    "MIDI ch10 note 50": "MIDI ch10 note 2",
+    "MIDI ch10 note 66": "MIDI ch10 note 2",
+    "MIDI ch10 note 82": "MIDI ch10 note 2",
+    "MIDI ch10 note 98": "MIDI ch10 note 2",
+    "MIDI ch10 note 114": "MIDI ch10 note 2",
+    "MIDI ch10 note 19": "MIDI ch10 note 3",
+    "MIDI ch10 note 35": "MIDI ch10 note 3",
+    "MIDI ch10 note 51": "MIDI ch10 note 3",
+    "MIDI ch10 note 67": "MIDI ch10 note 3",
+    "MIDI ch10 note 83": "MIDI ch10 note 3",
+    "MIDI ch10 note 99": "MIDI ch10 note 3",
+    "MIDI ch10 note 115": "MIDI ch10 note 3",
+    "MIDI ch10 note 20": "MIDI ch10 note 4",
+    "MIDI ch10 note 36": "MIDI ch10 note 4",
+    "MIDI ch10 note 52": "MIDI ch10 note 4",
+    "MIDI ch10 note 68": "MIDI ch10 note 4",
+    "MIDI ch10 note 84": "MIDI ch10 note 4",
+    "MIDI ch10 note 100": "MIDI ch10 note 4",
+    "MIDI ch10 note 116": "MIDI ch10 note 4",
+    "MIDI ch10 note 21": "MIDI ch10 note 5",
+    "MIDI ch10 note 37": "MIDI ch10 note 5",
+    "MIDI ch10 note 53": "MIDI ch10 note 5",
+    "MIDI ch10 note 69": "MIDI ch10 note 5",
+    "MIDI ch10 note 85": "MIDI ch10 note 5",
+    "MIDI ch10 note 101": "MIDI ch10 note 5",
+    "MIDI ch10 note 117": "MIDI ch10 note 5",
+    "MIDI ch10 note 22": "MIDI ch10 note 6",
+    "MIDI ch10 note 38": "MIDI ch10 note 6",
+    "MIDI ch10 note 54": "MIDI ch10 note 6",
+    "MIDI ch10 note 70": "MIDI ch10 note 6",
+    "MIDI ch10 note 86": "MIDI ch10 note 6",
+    "MIDI ch10 note 102": "MIDI ch10 note 6",
+    "MIDI ch10 note 118": "MIDI ch10 note 6",
+    "MIDI ch10 note 23": "MIDI ch10 note 7",
+    "MIDI ch10 note 39": "MIDI ch10 note 7",
+    "MIDI ch10 note 55": "MIDI ch10 note 7",
+    "MIDI ch10 note 71": "MIDI ch10 note 7",
+    "MIDI ch10 note 87": "MIDI ch10 note 7",
+    "MIDI ch10 note 103": "MIDI ch10 note 7",
+    "MIDI ch10 note 119": "MIDI ch10 note 7",
+    "MIDI ch6 note 71": "MIDI ch5 note 71"
+  }
+}

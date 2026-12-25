@@ -1,0 +1,3542 @@
+{
+  "unit": "mm",
+  "width": 482,
+  "height": 272.8,
+  "chassis": {
+    "height": 59.2,
+    "bodyThickness": 43.6253,
+    "cornerRadius": 7,
+    "shape": "roundedRect",
+    "minGap": 0.5
+  },
+  "provenance": {
+    "dimensions": "manufacturer",
+    "geometry": "estimated from top views and component proportions",
+    "estimated": [
+      "chassis.bodyThickness",
+      "chassis.cornerRadius",
+      "controls.*",
+      "print.*"
+    ],
+    "sources": [
+      "https://www.pioneerdj.com/en/news/2022/ddj-flx4-2-channel-dj-controller-for-multiple-dj-applications/",
+      "https://www.pioneerdj.com/product-images/558/b92a4a01-892f-4d24-ae4e-44f1872d1d24/ddj-flx4_3.png"
+    ]
+  },
+  "title": "DDJ-FLX4",
+  "print": [
+    {
+      "type": "panel",
+      "x": 241.0,
+      "y": 134.5934,
+      "w": 152.4325,
+      "h": 263.4658,
+      "color": "#232426",
+      "style": ""
+    },
+    {
+      "type": "line",
+      "x": 164.4825,
+      "y": 3.3121,
+      "w": 0.0,
+      "h": 263.1647,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 317.5175,
+      "y": 3.3121,
+      "w": 0.0,
+      "h": 263.1647,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 202.44,
+      "y": 23.7872,
+      "w": 0.0,
+      "h": 202.6428,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 278.9575,
+      "y": 23.7872,
+      "w": 0.0,
+      "h": 202.6428,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 166.29,
+      "y": 135.1956,
+      "w": 34.6438,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 280.765,
+      "y": 76.1792,
+      "w": 35.2463,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "text",
+      "x": 183.4613,
+      "y": 31.6159,
+      "text": "PERFORMANCE",
+      "size": 3.011,
+      "w": 30.7275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 183.4613,
+      "y": 35.5302,
+      "text": "DJ CONTROLLER",
+      "size": 3.011,
+      "w": 30.7275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 183.4613,
+      "y": 42.7567,
+      "text": "DDJ-FLX4",
+      "size": 5.721,
+      "w": 32.8362,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 183.4613,
+      "y": 52.9943,
+      "text": "rekordbox",
+      "size": 3.9143,
+      "w": 28.6188,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 183.4613,
+      "y": 60.823,
+      "text": "serato",
+      "size": 4.5166,
+      "w": 27.4138,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 241.0,
+      "y": 231.5488,
+      "text": "Pioneer DJ",
+      "size": 7.8287,
+      "w": 49.1038,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "line",
+      "x": 31.6313,
+      "y": 27.7015,
+      "w": 7.5312,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 57.5388,
+      "y": 27.7015,
+      "w": 10.2425,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 104.835,
+      "y": 27.7015,
+      "w": 9.0375,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "text",
+      "x": 23.1963,
+      "y": 15.0552,
+      "text": "IN",
+      "size": 3.9143,
+      "w": 27.1125,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 23.1963,
+      "y": 40.649,
+      "text": "IN ADJ",
+      "size": 3.3121,
+      "w": 18.6775,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 48.5013,
+      "y": 15.0552,
+      "text": "OUT",
+      "size": 3.9143,
+      "w": 27.1125,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 48.5013,
+      "y": 40.649,
+      "text": "OUT ADJ",
+      "size": 3.3121,
+      "w": 18.6775,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 73.8063,
+      "y": 17.1629,
+      "text": "4 BEAT / EXIT",
+      "size": 3.6132,
+      "w": 27.4138,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 73.8063,
+      "y": 38.2402,
+      "text": "ACTIVE",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 109.3538,
+      "y": 16.5607,
+      "text": "CUE / LOOP",
+      "size": 3.6132,
+      "w": 28.0163,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 109.3538,
+      "y": 21.3784,
+      "text": "CALL",
+      "size": 3.3121,
+      "w": 19.28,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 109.3538,
+      "y": 33.1214,
+      "text": "LOOP",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 99.1113,
+      "y": 37.9391,
+      "text": "DEL",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 119.8975,
+      "y": 37.9391,
+      "text": "MEMORY",
+      "size": 3.011,
+      "w": 16.5688,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 143.9975,
+      "y": 16.5607,
+      "text": "MASTER",
+      "size": 3.6132,
+      "w": 19.8825,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 143.9975,
+      "y": 38.5413,
+      "text": "TEMPO RANGE",
+      "size": 3.011,
+      "w": 27.1125,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 23.1963,
+      "y": 173.1347,
+      "text": "SHIFT",
+      "size": 3.6132,
+      "w": 16.5688,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 23.1963,
+      "y": 253.5294,
+      "text": "PLAY / PAUSE",
+      "size": 3.6132,
+      "w": 29.2213,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 143.9975,
+      "y": 253.5294,
+      "text": "TEMPO",
+      "size": 3.6132,
+      "w": 26.8113,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 129.5375,
+      "y": 182.1678,
+      "text": "−",
+      "size": 4.2155,
+      "w": 4.5188,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 129.5375,
+      "y": 211.977,
+      "text": "0",
+      "size": 3.3121,
+      "w": 4.5188,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 129.5375,
+      "y": 241.7863,
+      "text": "+",
+      "size": 4.2155,
+      "w": 4.5188,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 50.3088,
+      "y": 203.5461,
+      "text": "KEYBOARD",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 72.3,
+      "y": 203.5461,
+      "text": "PAD FX 2",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 94.5925,
+      "y": 203.5461,
+      "text": "BEAT LOOP",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 116.885,
+      "y": 203.5461,
+      "text": "KEY SHIFT",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 208.465,
+      "y": 10.5386,
+      "text": "LOAD",
+      "size": 3.6132,
+      "w": 19.28,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 208.465,
+      "y": 24.6905,
+      "text": "LINK",
+      "size": 3.011,
+      "w": 16.2675,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 221.1175,
+      "y": 27.551,
+      "text": "TRIM",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 221.1175,
+      "y": 50.736,
+      "text": "HI",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 211.7788,
+      "y": 69.8561,
+      "text": "−26",
+      "size": 3.011,
+      "w": 6.6275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 230.4563,
+      "y": 69.8561,
+      "text": "+6",
+      "size": 3.011,
+      "w": 6.025,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 221.1175,
+      "y": 75.1254,
+      "text": "MID",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 211.7788,
+      "y": 94.2455,
+      "text": "−26",
+      "size": 3.011,
+      "w": 6.6275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 230.4563,
+      "y": 94.2455,
+      "text": "+6",
+      "size": 3.011,
+      "w": 6.025,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 221.1175,
+      "y": 99.5148,
+      "text": "LOW",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 211.7788,
+      "y": 118.6349,
+      "text": "−26",
+      "size": 3.011,
+      "w": 6.6275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 230.4563,
+      "y": 118.6349,
+      "text": "+6",
+      "size": 3.011,
+      "w": 6.025,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 221.1175,
+      "y": 123.6031,
+      "text": "CFX",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 212.3813,
+      "y": 144.5298,
+      "text": "LOW",
+      "size": 3.011,
+      "w": 7.23,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 229.8538,
+      "y": 144.5298,
+      "text": "HI",
+      "size": 3.011,
+      "w": 7.23,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 221.1175,
+      "y": 170.1236,
+      "text": "1",
+      "size": 6.0221,
+      "w": 14.46,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "line",
+      "x": 344.9313,
+      "y": 27.7015,
+      "w": 7.5312,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 370.8388,
+      "y": 27.7015,
+      "w": 10.2425,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "line",
+      "x": 418.135,
+      "y": 27.7015,
+      "w": 9.0375,
+      "h": 0.0,
+      "color": "#111214"
+    },
+    {
+      "type": "text",
+      "x": 336.4963,
+      "y": 15.0552,
+      "text": "IN",
+      "size": 3.9143,
+      "w": 27.1125,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 336.4963,
+      "y": 40.649,
+      "text": "IN ADJ",
+      "size": 3.3121,
+      "w": 18.6775,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 361.8013,
+      "y": 15.0552,
+      "text": "OUT",
+      "size": 3.9143,
+      "w": 27.1125,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 361.8013,
+      "y": 40.649,
+      "text": "OUT ADJ",
+      "size": 3.3121,
+      "w": 18.6775,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 387.1063,
+      "y": 17.1629,
+      "text": "4 BEAT / EXIT",
+      "size": 3.6132,
+      "w": 27.4138,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 387.1063,
+      "y": 38.2402,
+      "text": "ACTIVE",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 422.6538,
+      "y": 16.5607,
+      "text": "CUE / LOOP",
+      "size": 3.6132,
+      "w": 28.0163,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 422.6538,
+      "y": 21.3784,
+      "text": "CALL",
+      "size": 3.3121,
+      "w": 19.28,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 422.6538,
+      "y": 33.1214,
+      "text": "LOOP",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 412.4113,
+      "y": 37.9391,
+      "text": "DEL",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 433.1975,
+      "y": 37.9391,
+      "text": "MEMORY",
+      "size": 3.011,
+      "w": 16.5688,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 457.2975,
+      "y": 16.5607,
+      "text": "MASTER",
+      "size": 3.6132,
+      "w": 19.8825,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 457.2975,
+      "y": 38.5413,
+      "text": "TEMPO RANGE",
+      "size": 3.011,
+      "w": 27.1125,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 336.4963,
+      "y": 173.1347,
+      "text": "SHIFT",
+      "size": 3.6132,
+      "w": 16.5688,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 336.4963,
+      "y": 253.5294,
+      "text": "PLAY / PAUSE",
+      "size": 3.6132,
+      "w": 29.2213,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 457.2975,
+      "y": 253.5294,
+      "text": "TEMPO",
+      "size": 3.6132,
+      "w": 26.8113,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 442.8375,
+      "y": 182.1678,
+      "text": "−",
+      "size": 4.2155,
+      "w": 4.5188,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 442.8375,
+      "y": 211.977,
+      "text": "0",
+      "size": 3.3121,
+      "w": 4.5188,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 442.8375,
+      "y": 241.7863,
+      "text": "+",
+      "size": 4.2155,
+      "w": 4.5188,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 363.6088,
+      "y": 203.5461,
+      "text": "KEYBOARD",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 385.6,
+      "y": 203.5461,
+      "text": "PAD FX 2",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 407.8925,
+      "y": 203.5461,
+      "text": "BEAT LOOP",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 430.185,
+      "y": 203.5461,
+      "text": "KEY SHIFT",
+      "size": 3.011,
+      "w": 18.075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 273.535,
+      "y": 10.5386,
+      "text": "LOAD",
+      "size": 3.6132,
+      "w": 19.28,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 273.535,
+      "y": 24.6905,
+      "text": "VIEW",
+      "size": 3.011,
+      "w": 16.2675,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 260.8825,
+      "y": 27.551,
+      "text": "TRIM",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 260.8825,
+      "y": 50.736,
+      "text": "HI",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 251.5438,
+      "y": 69.8561,
+      "text": "−26",
+      "size": 3.011,
+      "w": 6.6275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 270.2212,
+      "y": 69.8561,
+      "text": "+6",
+      "size": 3.011,
+      "w": 6.025,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 260.8825,
+      "y": 75.1254,
+      "text": "MID",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 251.5438,
+      "y": 94.2455,
+      "text": "−26",
+      "size": 3.011,
+      "w": 6.6275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 270.2212,
+      "y": 94.2455,
+      "text": "+6",
+      "size": 3.011,
+      "w": 6.025,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 260.8825,
+      "y": 99.5148,
+      "text": "LOW",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 251.5438,
+      "y": 118.6349,
+      "text": "−26",
+      "size": 3.011,
+      "w": 6.6275,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 270.2212,
+      "y": 118.6349,
+      "text": "+6",
+      "size": 3.011,
+      "w": 6.025,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 260.8825,
+      "y": 123.6031,
+      "text": "CFX",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 252.1463,
+      "y": 144.5298,
+      "text": "LOW",
+      "size": 3.011,
+      "w": 7.23,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 269.6188,
+      "y": 144.5298,
+      "text": "HI",
+      "size": 3.011,
+      "w": 7.23,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 260.8825,
+      "y": 170.1236,
+      "text": "2",
+      "size": 6.0221,
+      "w": 14.46,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 241.0,
+      "y": 26.7982,
+      "text": "BACK",
+      "size": 3.3121,
+      "w": 16.5688,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 241.0,
+      "y": 50.8865,
+      "text": "MIDI",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "panel",
+      "x": 241.0,
+      "y": 55.102,
+      "w": 6.025,
+      "h": 1.8066,
+      "color": "#778933",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 76.3298,
+      "text": "MIC LEVEL",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 96.3532,
+      "text": "−∞         0",
+      "size": 3.011,
+      "w": 19.5813,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 124.3558,
+      "text": "SMART",
+      "size": 3.6132,
+      "w": 18.9788,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 146.9386,
+      "text": "FX SELECT",
+      "size": 3.011,
+      "w": 21.0875,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 154.0146,
+      "text": "PHONES MIX",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 174.9413,
+      "text": "CUE     MASTER",
+      "size": 3.011,
+      "w": 24.4013,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 182.0172,
+      "text": "LEVEL",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 183.7625,
+      "y": 209.5682,
+      "text": "SMART",
+      "size": 3.6132,
+      "w": 20.7863,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 25.4433,
+      "text": "MASTER LEVEL",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 87.3201,
+      "text": "BEAT FX",
+      "size": 5.1188,
+      "w": 26.2088,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 104.1819,
+      "text": "1    2    1&2",
+      "size": 3.6132,
+      "w": 23.7988,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "panel",
+      "x": 297.635,
+      "y": 112.0106,
+      "w": 22.895,
+      "h": 8.732,
+      "color": "#0b0c0d",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 127.9691,
+      "text": "FX SELECT",
+      "size": 3.6132,
+      "w": 27.715,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 152.6596,
+      "text": "BEAT",
+      "size": 3.6132,
+      "w": 16.5688,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 290.405,
+      "y": 167.7148,
+      "text": "AUTO",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 304.865,
+      "y": 167.7148,
+      "text": "TAP",
+      "size": 3.011,
+      "w": 12.05,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 179.6084,
+      "text": "LEVEL / DEPTH",
+      "size": 3.9143,
+      "w": 31.6313,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 201.1373,
+      "text": "MIN        MAX",
+      "size": 3.011,
+      "w": 25.9075,
+      "color": "#bec0c0"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 208.966,
+      "text": "ON / OFF",
+      "size": 3.6132,
+      "w": 22.2925,
+      "color": "#e1e0df"
+    },
+    {
+      "type": "text",
+      "x": 297.635,
+      "y": 232.4521,
+      "text": "RELEASE FX",
+      "size": 3.011,
+      "w": 22.895,
+      "color": "#bec0c0"
+    }
+  ],
+  "controls": [
+    {
+      "id": "MIDI ch1 CC 34",
+      "type": "jog",
+      "label": "",
+      "x": 84.0487,
+      "y": 112.0106,
+      "w": 140.3825,
+      "h": 140.3825,
+      "style": "chrome",
+      "deck": "A",
+      "press": "MIDI ch1 note 54",
+      "material": "plastic",
+      "mould": "scallop",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 140.3825,
+        "h": 140.3825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.8518
+    },
+    {
+      "id": "MIDI ch1 note 16",
+      "type": "button",
+      "label": "",
+      "x": 23.1963,
+      "y": 27.7015,
+      "w": 14.46,
+      "h": 14.46,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Loop in",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.46,
+        "h": 14.46,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 3.1812
+      },
+      "thickness": 4.2529
+    },
+    {
+      "id": "MIDI ch1 note 17",
+      "type": "button",
+      "label": "",
+      "x": 48.5013,
+      "y": 27.7015,
+      "w": 14.46,
+      "h": 14.46,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Loop out",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.46,
+        "h": 14.46,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 3.1812
+      },
+      "thickness": 4.2529
+    },
+    {
+      "id": "MIDI ch1 note 77",
+      "type": "button",
+      "label": "",
+      "x": 73.8063,
+      "y": 27.7015,
+      "w": 10.2425,
+      "h": 10.2425,
+      "style": "round",
+      "color": "#535456",
+      "deck": "A",
+      "name": "4 beat / Exit",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.2425,
+        "h": 10.2425,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.2533
+      },
+      "thickness": 3.0125
+    },
+    {
+      "id": "MIDI ch1 note 81",
+      "type": "button",
+      "label": "◀",
+      "x": 99.1113,
+      "y": 27.7015,
+      "w": 8.7363,
+      "h": 8.7363,
+      "style": "round",
+      "color": "#535456",
+      "deck": "A",
+      "name": "Previous cue",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.7363,
+        "h": 8.7363,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.922
+      },
+      "thickness": 2.5695
+    },
+    {
+      "id": "MIDI ch1 note 83",
+      "type": "button",
+      "label": "▶",
+      "x": 119.8975,
+      "y": 27.7015,
+      "w": 8.7363,
+      "h": 8.7363,
+      "style": "round",
+      "color": "#535456",
+      "deck": "A",
+      "name": "Next cue",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.7363,
+        "h": 8.7363,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.922
+      },
+      "thickness": 2.5695
+    },
+    {
+      "id": "MIDI ch1 note 88",
+      "type": "button",
+      "label": "SYNC",
+      "x": 143.9975,
+      "y": 27.7015,
+      "w": 12.9538,
+      "h": 12.9538,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Beat sync",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 12.9538,
+        "h": 12.9538,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.8498
+      },
+      "thickness": 3.8099
+    },
+    {
+      "id": "MIDI ch1 note 63",
+      "type": "button",
+      "label": "",
+      "x": 23.1963,
+      "y": 181.2645,
+      "w": 8.435,
+      "h": 8.4309,
+      "style": "solid",
+      "color": "#535456",
+      "deck": "A",
+      "name": "Shift",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.435,
+        "h": 8.4309,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8548
+      },
+      "thickness": 2.6732
+    },
+    {
+      "id": "MIDI ch1 note 12",
+      "type": "button",
+      "label": "CUE",
+      "x": 23.1963,
+      "y": 208.0627,
+      "w": 25.0038,
+      "h": 25.0038,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Cue",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0038,
+        "h": 25.0038,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5008
+      },
+      "thickness": 7.3541
+    },
+    {
+      "id": "MIDI ch1 note 11",
+      "type": "button",
+      "label": "▶ Ⅱ",
+      "x": 23.1963,
+      "y": 236.6675,
+      "w": 25.0038,
+      "h": 25.0038,
+      "style": "round",
+      "color": "#b5dc58",
+      "deck": "A",
+      "name": "Play / Pause",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0038,
+        "h": 25.0038,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5008
+      },
+      "thickness": 7.3541
+    },
+    {
+      "id": "MIDI ch1 CC 0",
+      "type": "fader",
+      "label": "",
+      "x": 143.9975,
+      "y": 211.977,
+      "w": 23.4975,
+      "h": 73.4693,
+      "deck": "A",
+      "name": "Tempo",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.4975,
+        "h": 73.4693,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 19.033,
+        "h": 9.7829
+      },
+      "travel": 58.7754,
+      "thickness": 11.0191
+    },
+    {
+      "id": "MIDI ch1 note 27",
+      "type": "button",
+      "label": "HOT CUE",
+      "x": 50.3088,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Hot cue mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch1 note 30",
+      "type": "button",
+      "label": "PAD FX 1",
+      "x": 72.3,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Pad FX 1 mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch1 note 32",
+      "type": "button",
+      "label": "BEAT JUMP",
+      "x": 94.5925,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Beat jump mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch1 note 34",
+      "type": "button",
+      "label": "SAMPLER",
+      "x": 116.885,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Sampler mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch8 note 0",
+      "type": "pad",
+      "label": "",
+      "x": 50.3088,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 1",
+      "type": "pad",
+      "label": "",
+      "x": 72.3,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 2",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 2",
+      "type": "pad",
+      "label": "",
+      "x": 94.5925,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 3",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 3",
+      "type": "pad",
+      "label": "",
+      "x": 116.885,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 4",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 4",
+      "type": "pad",
+      "label": "",
+      "x": 50.3088,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 5",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 5",
+      "type": "pad",
+      "label": "",
+      "x": 72.3,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 6",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 6",
+      "type": "pad",
+      "label": "",
+      "x": 94.5925,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 7",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch8 note 7",
+      "type": "pad",
+      "label": "",
+      "x": 116.885,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "A",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 8",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch7 note 70",
+      "type": "button",
+      "label": "",
+      "x": 208.465,
+      "y": 17.464,
+      "w": 15.0625,
+      "h": 6.9254,
+      "style": "solid",
+      "color": "#535456",
+      "deck": "A",
+      "name": "Load",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.0625,
+        "h": 6.9254,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5236
+      },
+      "thickness": 2.1959
+    },
+    {
+      "id": "MIDI ch1 CC 4",
+      "type": "knob",
+      "label": "",
+      "x": 221.1175,
+      "y": 37.9391,
+      "w": 12.3513,
+      "h": 12.3513,
+      "style": "barrel",
+      "deck": "A",
+      "initial": 0.35,
+      "name": "Trim",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 12.3513,
+        "h": 12.3513,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 11.6102
+    },
+    {
+      "id": "MIDI ch1 CC 7",
+      "type": "knob",
+      "label": "",
+      "x": 221.1175,
+      "y": 62.3285,
+      "w": 14.7613,
+      "h": 14.7613,
+      "style": "barrel",
+      "deck": "A",
+      "initial": 0.5,
+      "name": "EQ high",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7613,
+        "h": 14.7613,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8756
+    },
+    {
+      "id": "MIDI ch1 CC 11",
+      "type": "knob",
+      "label": "",
+      "x": 221.1175,
+      "y": 86.7179,
+      "w": 14.7613,
+      "h": 14.7613,
+      "style": "barrel",
+      "deck": "A",
+      "initial": 0.5,
+      "name": "EQ mid",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7613,
+        "h": 14.7613,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8756
+    },
+    {
+      "id": "MIDI ch1 CC 15",
+      "type": "knob",
+      "label": "",
+      "x": 221.1175,
+      "y": 111.1073,
+      "w": 14.7613,
+      "h": 14.7613,
+      "style": "barrel",
+      "deck": "A",
+      "initial": 0.5,
+      "name": "EQ low",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7613,
+        "h": 14.7613,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8756
+    },
+    {
+      "id": "MIDI ch7 CC 23",
+      "type": "knob",
+      "label": "",
+      "x": 221.1175,
+      "y": 135.7978,
+      "w": 15.9663,
+      "h": 15.9663,
+      "style": "barrel",
+      "deck": "A",
+      "initial": 0.5,
+      "name": "Color FX",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9663,
+        "h": 15.9663,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0083
+    },
+    {
+      "id": "MIDI ch1 note 84",
+      "type": "button",
+      "label": "CUE",
+      "x": 221.1175,
+      "y": 160.4883,
+      "w": 15.665,
+      "h": 7.2265,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "A",
+      "name": "Channel cue",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.665,
+        "h": 7.2265,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5898
+      },
+      "thickness": 2.2172
+    },
+    {
+      "id": "MIDI ch1 CC 19",
+      "type": "fader",
+      "label": "",
+      "x": 221.1175,
+      "y": 200.8362,
+      "w": 27.1125,
+      "h": 52.3921,
+      "deck": "A",
+      "initial": 0.5,
+      "name": "Channel fader",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 27.1125,
+        "h": 52.3921,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 21.9611,
+        "h": 11.288
+      },
+      "travel": 40.9041,
+      "thickness": 12.7143
+    },
+    {
+      "id": "meter.L",
+      "type": "meter",
+      "label": "",
+      "x": 236.4813,
+      "y": 87.019,
+      "w": 4.82,
+      "h": 43.3589,
+      "deck": "A",
+      "segments": 5,
+      "side": "left",
+      "thresholdsDb": [
+        -34.01575,
+        -23.81102,
+        -15.49606,
+        -10.20472,
+        -3.40157
+      ],
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 4.82,
+        "h": 43.3589,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.0604
+      },
+      "thickness": 1
+    },
+    {
+      "id": "MIDI ch2 CC 34",
+      "type": "jog",
+      "label": "",
+      "x": 397.3487,
+      "y": 112.0106,
+      "w": 140.3825,
+      "h": 140.3825,
+      "style": "chrome",
+      "deck": "B",
+      "press": "MIDI ch2 note 54",
+      "material": "plastic",
+      "mould": "scallop",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 140.3825,
+        "h": 140.3825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.8518
+    },
+    {
+      "id": "MIDI ch2 note 16",
+      "type": "button",
+      "label": "",
+      "x": 336.4963,
+      "y": 27.7015,
+      "w": 14.46,
+      "h": 14.46,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Loop in",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.46,
+        "h": 14.46,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 3.1812
+      },
+      "thickness": 4.2529
+    },
+    {
+      "id": "MIDI ch2 note 17",
+      "type": "button",
+      "label": "",
+      "x": 361.8013,
+      "y": 27.7015,
+      "w": 14.46,
+      "h": 14.46,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Loop out",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.46,
+        "h": 14.46,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 3.1812
+      },
+      "thickness": 4.2529
+    },
+    {
+      "id": "MIDI ch2 note 77",
+      "type": "button",
+      "label": "",
+      "x": 387.1063,
+      "y": 27.7015,
+      "w": 10.2425,
+      "h": 10.2425,
+      "style": "round",
+      "color": "#535456",
+      "deck": "B",
+      "name": "4 beat / Exit",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.2425,
+        "h": 10.2425,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.2533
+      },
+      "thickness": 3.0125
+    },
+    {
+      "id": "MIDI ch2 note 81",
+      "type": "button",
+      "label": "◀",
+      "x": 412.4113,
+      "y": 27.7015,
+      "w": 8.7363,
+      "h": 8.7363,
+      "style": "round",
+      "color": "#535456",
+      "deck": "B",
+      "name": "Previous cue",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.7363,
+        "h": 8.7363,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.922
+      },
+      "thickness": 2.5695
+    },
+    {
+      "id": "MIDI ch2 note 83",
+      "type": "button",
+      "label": "▶",
+      "x": 433.1975,
+      "y": 27.7015,
+      "w": 8.7363,
+      "h": 8.7363,
+      "style": "round",
+      "color": "#535456",
+      "deck": "B",
+      "name": "Next cue",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.7363,
+        "h": 8.7363,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.922
+      },
+      "thickness": 2.5695
+    },
+    {
+      "id": "MIDI ch2 note 88",
+      "type": "button",
+      "label": "SYNC",
+      "x": 457.2975,
+      "y": 27.7015,
+      "w": 12.9538,
+      "h": 12.9538,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Beat sync",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 12.9538,
+        "h": 12.9538,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.8498
+      },
+      "thickness": 3.8099
+    },
+    {
+      "id": "MIDI ch2 note 63",
+      "type": "button",
+      "label": "",
+      "x": 336.4963,
+      "y": 181.2645,
+      "w": 8.435,
+      "h": 8.4309,
+      "style": "solid",
+      "color": "#535456",
+      "deck": "B",
+      "name": "Shift",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.435,
+        "h": 8.4309,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8548
+      },
+      "thickness": 2.6732
+    },
+    {
+      "id": "MIDI ch2 note 12",
+      "type": "button",
+      "label": "CUE",
+      "x": 336.4963,
+      "y": 208.0627,
+      "w": 25.0038,
+      "h": 25.0038,
+      "style": "round",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Cue",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0038,
+        "h": 25.0038,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5008
+      },
+      "thickness": 7.3541
+    },
+    {
+      "id": "MIDI ch2 note 11",
+      "type": "button",
+      "label": "▶ Ⅱ",
+      "x": 336.4963,
+      "y": 236.6675,
+      "w": 25.0038,
+      "h": 25.0038,
+      "style": "round",
+      "color": "#b5dc58",
+      "deck": "B",
+      "name": "Play / Pause",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.0038,
+        "h": 25.0038,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 5.5008
+      },
+      "thickness": 7.3541
+    },
+    {
+      "id": "MIDI ch2 CC 0",
+      "type": "fader",
+      "label": "",
+      "x": 457.2975,
+      "y": 211.977,
+      "w": 23.4975,
+      "h": 73.4693,
+      "deck": "B",
+      "name": "Tempo",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 23.4975,
+        "h": 73.4693,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 19.033,
+        "h": 9.7829
+      },
+      "travel": 58.7754,
+      "thickness": 11.0191
+    },
+    {
+      "id": "MIDI ch2 note 27",
+      "type": "button",
+      "label": "HOT CUE",
+      "x": 363.6088,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Hot cue mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch2 note 30",
+      "type": "button",
+      "label": "PAD FX 1",
+      "x": 385.6,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Pad FX 1 mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch2 note 32",
+      "type": "button",
+      "label": "BEAT JUMP",
+      "x": 407.8925,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Beat jump mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch2 note 34",
+      "type": "button",
+      "label": "SAMPLER",
+      "x": 430.185,
+      "y": 196.6208,
+      "w": 18.075,
+      "h": 6.6243,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Sampler mode",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.075,
+        "h": 6.6243,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.4573
+      },
+      "thickness": 2.0325
+    },
+    {
+      "id": "MIDI ch10 note 0",
+      "type": "pad",
+      "label": "",
+      "x": 363.6088,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 1",
+      "type": "pad",
+      "label": "",
+      "x": 385.6,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 2",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 2",
+      "type": "pad",
+      "label": "",
+      "x": 407.8925,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 3",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 3",
+      "type": "pad",
+      "label": "",
+      "x": 430.185,
+      "y": 218.9024,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 4",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 4",
+      "type": "pad",
+      "label": "",
+      "x": 363.6088,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 5",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 5",
+      "type": "pad",
+      "label": "",
+      "x": 385.6,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 6",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 6",
+      "type": "pad",
+      "label": "",
+      "x": 407.8925,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 7",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch10 note 7",
+      "type": "pad",
+      "label": "",
+      "x": 430.185,
+      "y": 241.1841,
+      "w": 18.6775,
+      "h": 18.6684,
+      "style": "border",
+      "deck": "B",
+      "color": "#ff9d38",
+      "material": "rubber",
+      "name": "Pad 8",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.6775,
+        "h": 18.6684,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 4.107
+      },
+      "thickness": 5.7278
+    },
+    {
+      "id": "MIDI ch7 note 71",
+      "type": "button",
+      "label": "",
+      "x": 273.535,
+      "y": 17.464,
+      "w": 15.0625,
+      "h": 6.9254,
+      "style": "solid",
+      "color": "#535456",
+      "deck": "B",
+      "name": "Load",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.0625,
+        "h": 6.9254,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5236
+      },
+      "thickness": 2.1959
+    },
+    {
+      "id": "MIDI ch2 CC 4",
+      "type": "knob",
+      "label": "",
+      "x": 260.8825,
+      "y": 37.9391,
+      "w": 12.3513,
+      "h": 12.3513,
+      "style": "barrel",
+      "deck": "B",
+      "initial": 0.35,
+      "name": "Trim",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 12.3513,
+        "h": 12.3513,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 11.6102
+    },
+    {
+      "id": "MIDI ch2 CC 7",
+      "type": "knob",
+      "label": "",
+      "x": 260.8825,
+      "y": 62.3285,
+      "w": 14.7613,
+      "h": 14.7613,
+      "style": "barrel",
+      "deck": "B",
+      "initial": 0.5,
+      "name": "EQ high",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7613,
+        "h": 14.7613,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8756
+    },
+    {
+      "id": "MIDI ch2 CC 11",
+      "type": "knob",
+      "label": "",
+      "x": 260.8825,
+      "y": 86.7179,
+      "w": 14.7613,
+      "h": 14.7613,
+      "style": "barrel",
+      "deck": "B",
+      "initial": 0.5,
+      "name": "EQ mid",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7613,
+        "h": 14.7613,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8756
+    },
+    {
+      "id": "MIDI ch2 CC 15",
+      "type": "knob",
+      "label": "",
+      "x": 260.8825,
+      "y": 111.1073,
+      "w": 14.7613,
+      "h": 14.7613,
+      "style": "barrel",
+      "deck": "B",
+      "initial": 0.5,
+      "name": "EQ low",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7613,
+        "h": 14.7613,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8756
+    },
+    {
+      "id": "MIDI ch7 CC 24",
+      "type": "knob",
+      "label": "",
+      "x": 260.8825,
+      "y": 135.7978,
+      "w": 15.9663,
+      "h": 15.9663,
+      "style": "barrel",
+      "deck": "B",
+      "initial": 0.5,
+      "name": "Color FX",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9663,
+        "h": 15.9663,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0083
+    },
+    {
+      "id": "MIDI ch2 note 84",
+      "type": "button",
+      "label": "CUE",
+      "x": 260.8825,
+      "y": 160.4883,
+      "w": 15.665,
+      "h": 7.2265,
+      "style": "border",
+      "color": "#ff9d38",
+      "deck": "B",
+      "name": "Channel cue",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.665,
+        "h": 7.2265,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5898
+      },
+      "thickness": 2.2172
+    },
+    {
+      "id": "MIDI ch2 CC 19",
+      "type": "fader",
+      "label": "",
+      "x": 260.8825,
+      "y": 200.8362,
+      "w": 27.1125,
+      "h": 52.3921,
+      "deck": "B",
+      "initial": 0.5,
+      "name": "Channel fader",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 27.1125,
+        "h": 52.3921,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 21.9611,
+        "h": 11.288
+      },
+      "travel": 40.9041,
+      "thickness": 12.7143
+    },
+    {
+      "id": "meter.R",
+      "type": "meter",
+      "label": "",
+      "x": 245.5188,
+      "y": 87.019,
+      "w": 4.82,
+      "h": 43.3589,
+      "deck": "B",
+      "segments": 5,
+      "side": "right",
+      "thresholdsDb": [
+        -34.01575,
+        -23.81102,
+        -15.49606,
+        -10.20472,
+        -3.40157
+      ],
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 4.82,
+        "h": 43.3589,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.0604
+      },
+      "thickness": 1
+    },
+    {
+      "id": "MIDI ch7 CC 64",
+      "type": "encoder",
+      "label": "",
+      "x": 241.0,
+      "y": 14.7541,
+      "w": 16.2675,
+      "h": 16.2675,
+      "style": "grip",
+      "press": "MIDI ch7 note 65",
+      "name": "Browse",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 16.2675,
+        "h": 16.2675,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 9.5978
+    },
+    {
+      "id": "MIDI ch7 CC 31",
+      "type": "crossfader",
+      "label": "",
+      "x": 241.0,
+      "y": 249.3139,
+      "w": 56.0325,
+      "h": 22.5828,
+      "initial": 0.5,
+      "name": "Crossfader",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 56.0325,
+        "h": 22.5828,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 11.1433,
+        "h": 21.6795
+      },
+      "travel": 43.145,
+      "thickness": 12.5513
+    },
+    {
+      "id": "MIDI ch7 CC 5",
+      "type": "knob",
+      "label": "",
+      "x": 183.7625,
+      "y": 87.3201,
+      "w": 13.5563,
+      "h": 13.5563,
+      "style": "barrel",
+      "initial": 0.3,
+      "name": "Microphone level",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 13.5563,
+        "h": 13.5563,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.7429
+    },
+    {
+      "id": "MIDI ch7 note 0",
+      "type": "button",
+      "label": "CFX",
+      "x": 183.7625,
+      "y": 135.7978,
+      "w": 11.7488,
+      "h": 11.7488,
+      "style": "round",
+      "color": "#ff9d38",
+      "name": "Smart CFX",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 11.7488,
+        "h": 11.7488,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.5847
+      },
+      "thickness": 3.4555
+    },
+    {
+      "id": "MIDI ch7 CC 12",
+      "type": "knob",
+      "label": "",
+      "x": 183.7625,
+      "y": 165.0049,
+      "w": 13.5563,
+      "h": 13.5563,
+      "style": "barrel",
+      "initial": 0.5,
+      "name": "Headphone mix",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 13.5563,
+        "h": 13.5563,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.7429
+    },
+    {
+      "id": "MIDI ch7 CC 13",
+      "type": "knob",
+      "label": "",
+      "x": 183.7625,
+      "y": 193.0075,
+      "w": 13.5563,
+      "h": 13.5563,
+      "style": "barrel",
+      "initial": 0.34,
+      "name": "Headphone level",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 13.5563,
+        "h": 13.5563,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.7429
+    },
+    {
+      "id": "MIDI ch7 note 1",
+      "type": "button",
+      "label": "FADER",
+      "x": 183.7625,
+      "y": 220.7091,
+      "w": 12.05,
+      "h": 12.05,
+      "style": "round",
+      "color": "#ff9d38",
+      "name": "Smart fader",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 12.05,
+        "h": 12.05,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.651
+      },
+      "thickness": 3.5441
+    },
+    {
+      "id": "MIDI ch7 CC 8",
+      "type": "knob",
+      "label": "",
+      "x": 297.635,
+      "y": 37.9391,
+      "w": 16.5688,
+      "h": 16.5688,
+      "style": "barrel",
+      "initial": 0.5,
+      "name": "Master level",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 16.5688,
+        "h": 16.5688,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.5747
+    },
+    {
+      "id": "MIDI ch7 note 99",
+      "type": "button",
+      "label": "CUE",
+      "x": 297.635,
+      "y": 62.3285,
+      "w": 15.3638,
+      "h": 6.9254,
+      "style": "border",
+      "color": "#ff9d38",
+      "name": "Master cue",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.3638,
+        "h": 6.9254,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5236
+      },
+      "thickness": 2.1248
+    },
+    {
+      "id": "MIDI ch5 note 16",
+      "type": "switch",
+      "label": "",
+      "x": 292.5138,
+      "y": 112.0106,
+      "w": 9.64,
+      "h": 7.5276,
+      "color": "#535456",
+      "name": "FX contact 1",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.64,
+        "h": 7.5276,
+        "shape": "rect"
+      },
+      "thickness": 1.5772
+    },
+    {
+      "id": "MIDI ch6 note 17",
+      "type": "switch",
+      "label": "",
+      "x": 302.7563,
+      "y": 112.0106,
+      "w": 9.64,
+      "h": 7.5276,
+      "color": "#535456",
+      "name": "FX contact 2",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.64,
+        "h": 7.5276,
+        "shape": "rect"
+      },
+      "thickness": 1.5772
+    },
+    {
+      "id": "MIDI ch5 note 99",
+      "type": "button",
+      "label": "▼",
+      "x": 297.635,
+      "y": 135.7978,
+      "w": 15.3638,
+      "h": 6.9254,
+      "style": "solid",
+      "color": "#535456",
+      "name": "FX select",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.3638,
+        "h": 6.9254,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5236
+      },
+      "thickness": 2.1959
+    },
+    {
+      "id": "MIDI ch5 note 74",
+      "type": "button",
+      "label": "◀",
+      "x": 290.405,
+      "y": 160.4883,
+      "w": 10.845,
+      "h": 7.2265,
+      "style": "solid",
+      "color": "#535456",
+      "name": "Beat −",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.845,
+        "h": 7.2265,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5898
+      },
+      "thickness": 2.2913
+    },
+    {
+      "id": "MIDI ch5 note 75",
+      "type": "button",
+      "label": "▶",
+      "x": 304.865,
+      "y": 160.4883,
+      "w": 10.845,
+      "h": 7.2265,
+      "style": "solid",
+      "color": "#535456",
+      "name": "Beat +",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 10.845,
+        "h": 7.2265,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.5898
+      },
+      "thickness": 2.2913
+    },
+    {
+      "id": "MIDI ch5 CC 2",
+      "type": "knob",
+      "label": "",
+      "x": 297.635,
+      "y": 191.8031,
+      "w": 15.9663,
+      "h": 15.9663,
+      "style": "barrel",
+      "initial": 0.5,
+      "name": "Level / Depth",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.9663,
+        "h": 15.9663,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 15.0083
+    },
+    {
+      "id": "MIDI ch5 note 71",
+      "type": "button",
+      "label": "",
+      "x": 297.635,
+      "y": 220.7091,
+      "w": 13.8575,
+      "h": 13.8575,
+      "style": "round",
+      "color": "#ff9d38",
+      "name": "FX on / off",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 13.8575,
+        "h": 13.8575,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 3.0486
+      },
+      "thickness": 4.0757
+    }
+  ],
+  "bake": {
+    "version": 1,
+    "plate": "assets/chassis.png",
+    "masks": {
+      "MIDI ch1 note 16": "assets/lamp-001.png",
+      "MIDI ch1 note 17": "assets/lamp-002.png",
+      "MIDI ch1 note 77": "assets/lamp-003.png",
+      "MIDI ch1 note 81": "assets/lamp-004.png",
+      "MIDI ch1 note 83": "assets/lamp-005.png",
+      "MIDI ch1 note 88": "assets/lamp-006.png",
+      "MIDI ch1 note 63": "assets/lamp-007.png",
+      "MIDI ch1 note 12": "assets/lamp-008.png",
+      "MIDI ch1 note 11": "assets/lamp-009.png",
+      "MIDI ch1 note 27": "assets/lamp-011.png",
+      "MIDI ch1 note 30": "assets/lamp-012.png",
+      "MIDI ch1 note 32": "assets/lamp-013.png",
+      "MIDI ch1 note 34": "assets/lamp-014.png",
+      "MIDI ch8 note 0": "assets/lamp-015.png",
+      "MIDI ch8 note 1": "assets/lamp-016.png",
+      "MIDI ch8 note 2": "assets/lamp-017.png",
+      "MIDI ch8 note 3": "assets/lamp-018.png",
+      "MIDI ch8 note 4": "assets/lamp-019.png",
+      "MIDI ch8 note 5": "assets/lamp-020.png",
+      "MIDI ch8 note 6": "assets/lamp-021.png",
+      "MIDI ch8 note 7": "assets/lamp-022.png",
+      "MIDI ch7 note 70": "assets/lamp-023.png",
+      "MIDI ch1 note 84": "assets/lamp-029.png",
+      "meter.L": "assets/lamp-031.png",
+      "MIDI ch2 note 16": "assets/lamp-033.png",
+      "MIDI ch2 note 17": "assets/lamp-034.png",
+      "MIDI ch2 note 77": "assets/lamp-035.png",
+      "MIDI ch2 note 81": "assets/lamp-036.png",
+      "MIDI ch2 note 83": "assets/lamp-037.png",
+      "MIDI ch2 note 88": "assets/lamp-038.png",
+      "MIDI ch2 note 63": "assets/lamp-039.png",
+      "MIDI ch2 note 12": "assets/lamp-040.png",
+      "MIDI ch2 note 11": "assets/lamp-041.png",
+      "MIDI ch2 note 27": "assets/lamp-043.png",
+      "MIDI ch2 note 30": "assets/lamp-044.png",
+      "MIDI ch2 note 32": "assets/lamp-045.png",
+      "MIDI ch2 note 34": "assets/lamp-046.png",
+      "MIDI ch10 note 0": "assets/lamp-047.png",
+      "MIDI ch10 note 1": "assets/lamp-048.png",
+      "MIDI ch10 note 2": "assets/lamp-049.png",
+      "MIDI ch10 note 3": "assets/lamp-050.png",
+      "MIDI ch10 note 4": "assets/lamp-051.png",
+      "MIDI ch10 note 5": "assets/lamp-052.png",
+      "MIDI ch10 note 6": "assets/lamp-053.png",
+      "MIDI ch10 note 7": "assets/lamp-054.png",
+      "MIDI ch7 note 71": "assets/lamp-055.png",
+      "MIDI ch2 note 84": "assets/lamp-061.png",
+      "meter.R": "assets/lamp-063.png",
+      "MIDI ch7 note 0": "assets/lamp-067.png",
+      "MIDI ch7 note 1": "assets/lamp-070.png",
+      "MIDI ch7 note 99": "assets/lamp-072.png",
+      "MIDI ch5 note 99": "assets/lamp-075.png",
+      "MIDI ch5 note 74": "assets/lamp-076.png",
+      "MIDI ch5 note 75": "assets/lamp-077.png",
+      "MIDI ch5 note 71": "assets/lamp-079.png"
+    }
+  },
+  "finish": {
+    "color": "#191a1c",
+    "roughness": 0.63,
+    "metallic": 0.13
+  }
+}

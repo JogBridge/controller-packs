@@ -1,0 +1,13 @@
+{
+  "rgb": false,
+  "brightnessSteps": 32,
+  "ledReadback": false,
+  "meters": 2,
+  "padColors": [
+    "green",
+    "blue"
+  ],
+  "verification": "partial",
+  "verified": ["windows-hid-enumeration", "input-snapshot-1-2", "output-report-write-128", "replay"],
+  "unconfirmed": ["physical-motion", "visible-light", "usb-replug"]
+}

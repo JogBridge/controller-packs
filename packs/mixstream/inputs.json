@@ -1,0 +1,14 @@
+{
+  "wrappedCcPairs": [
+    {
+      "channel": 3,
+      "msb": 55,
+      "lsb": 77
+    },
+    {
+      "channel": 4,
+      "msb": 55,
+      "lsb": 77
+    }
+  ]
+}

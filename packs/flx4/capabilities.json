@@ -1,0 +1,19 @@
+{
+  "rgb": false,
+  "brightnessSteps": 2,
+  "ledReadback": false,
+  "meters": 2,
+  "verification": "replay",
+  "dimensionsMm": {
+    "width": 482,
+    "depth": 272.8,
+    "height": 59.2
+  },
+  "padOutputMode": "Hot Cue",
+  "unconfirmed": [
+    "USB MIDI port naming",
+    "physical motion",
+    "LED illumination",
+    "meter calibration"
+  ]
+}

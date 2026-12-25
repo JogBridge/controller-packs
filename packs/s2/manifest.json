@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "version": "1.0.0",
+  "license": "LicenseRef-JogBridge",
+  "id": "s2",
+  "name": "Traktor Kontrol S2 MK1",
+  "manufacturer": "Native Instruments",
+  "transport": "hid",
+  "vid": 6092,
+  "pid": 4353,
+  "usagePage": 65281,
+  "usage": 0,
+  "inputBytes": 53,
+  "autoConnect": true,
+  "startupPriority": 100,
+  "legacyNames": ["Kontrol S2 MK1"],
+  "defaultBindings": {
+    "S2 L jog": {"action":"mouseX","mode":"delta","gain":3},
+    "S2 R jog": {"action":"scroll","mode":"delta","gain":0.05},
+    "S2 L pad 1": {"action":"key","output":"A"},
+    "S2 L pad 2": {"action":"key","output":"S"},
+    "S2 L pad 3": {"action":"click","output":"left"},
+    "S2 L pad 4": {"action":"click","output":"right"},
+    "S2 R pad 1": {"action":"key","output":"A"},
+    "S2 R pad 2": {"action":"key","output":"S"},
+    "S2 R pad 3": {"action":"click","output":"left"},
+    "S2 R pad 4": {"action":"click","output":"right"}
+  }
+}

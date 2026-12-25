@@ -1,0 +1,415 @@
+{
+  "version": 2,
+  "transport": "midi",
+  "discrete": true,
+  "leds": {
+    "MIDI ch1 note 16": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 16
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 17": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 17
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 88": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 88
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 12": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 12
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 11": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 11
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 27": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 27
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 30": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 30
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 32": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 32
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 34": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 34
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 0": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 0
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 1": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 1
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 2": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 2
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 3": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 3
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 4": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 4
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 5": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 5
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 6": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 6
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch8 note 7": {
+      "output": {
+        "type": "note",
+        "channel": 8,
+        "number": 7
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch1 note 84": {
+      "output": {
+        "type": "note",
+        "channel": 1,
+        "number": 84
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 16": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 16
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 17": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 17
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 88": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 88
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 12": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 12
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 11": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 11
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 27": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 27
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 30": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 30
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 32": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 32
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 34": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 34
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 0": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 0
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 1": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 1
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 2": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 2
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 3": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 3
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 4": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 4
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 5": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 5
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 6": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 6
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch10 note 7": {
+      "output": {
+        "type": "note",
+        "channel": 10,
+        "number": 7
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch2 note 84": {
+      "output": {
+        "type": "note",
+        "channel": 2,
+        "number": 84
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch7 note 0": {
+      "output": {
+        "type": "note",
+        "channel": 7,
+        "number": 0
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    },
+    "MIDI ch7 note 1": {
+      "output": {
+        "type": "note",
+        "channel": 7,
+        "number": 1
+      },
+      "off": 0,
+      "dim": 127,
+      "on": 127
+    }
+  },
+  "meters": [
+    {
+      "source": "left",
+      "kind": "continuous",
+      "output": {
+        "type": "cc",
+        "channel": 1,
+        "number": 2
+      },
+      "min": 0,
+      "max": 127,
+      "curve": "db",
+      "floor_db": -48
+    },
+    {
+      "source": "right",
+      "kind": "continuous",
+      "output": {
+        "type": "cc",
+        "channel": 2,
+        "number": 2
+      },
+      "min": 0,
+      "max": 127,
+      "curve": "db",
+      "floor_db": -48
+    }
+  ]
+}

@@ -1,0 +1,2845 @@
+{
+  "unit": "mm",
+  "width": 438,
+  "height": 292,
+  "chassis": {
+    "height": 44,
+    "bodyThickness": 29.5898,
+    "cornerRadius": 3.5,
+    "shape": "roundedRect",
+    "minGap": 0.5
+  },
+  "provenance": {
+    "dimensions": "estimated from secondary sources",
+    "geometry": "estimated from top views and component proportions",
+    "estimated": [
+      "chassis.bodyThickness",
+      "chassis.cornerRadius",
+      "controls.*",
+      "print.*",
+      "width",
+      "height",
+      "chassis.height"
+    ],
+    "sources": [
+      "https://www.bax-shop.co.uk/products-out-of-stock/native-instruments-traktor-kontrol-s2-dj-midi-controller",
+      "https://findmy.djgear2k.com/controllers/native-instruments/kontrol-s2-mk1/",
+      "https://djtechtools.com/2011/10/18/review-native-instruments-traktor-kontrol-s2/"
+    ]
+  },
+  "fascia": true,
+  "title": "TRAKTOR  KONTROL  S2",
+  "print": [
+    {
+      "type": "panel",
+      "x": 219.0,
+      "y": 145.3979,
+      "w": 133.59,
+      "h": 263.7031,
+      "color": "#060709",
+      "style": "glass"
+    },
+    {
+      "type": "panel",
+      "x": 219.0,
+      "y": 8.7299,
+      "w": 431.43,
+      "h": 11.7402,
+      "color": "#44464a",
+      "style": ""
+    },
+    {
+      "type": "panel",
+      "x": 219.0,
+      "y": 280.8619,
+      "w": 431.43,
+      "h": 5.7196,
+      "color": "#17191b",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 49.8225,
+      "y": 8.7299,
+      "text": "TRAKTOR  KONTROL  S2",
+      "size": 6.8438,
+      "color": "#f4f4f4",
+      "w": 84.5888
+    },
+    {
+      "type": "text",
+      "x": 402.4125,
+      "y": 8.7299,
+      "text": "NATIVE INSTRUMENTS",
+      "size": 4.1063,
+      "color": "#afb6bd",
+      "w": 56.3925
+    },
+    {
+      "type": "panel",
+      "x": 219.0,
+      "y": 117.7031,
+      "w": 39.6938,
+      "h": 101.4474,
+      "color": "#425260",
+      "style": ""
+    },
+    {
+      "type": "fixed",
+      "x": 219.0,
+      "y": 29.8021,
+      "w": 14.235,
+      "h": 14.235
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 42.7464,
+      "text": "LEVEL",
+      "size": 3.5587,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "line",
+      "x": 202.0275,
+      "y": 118.3052,
+      "w": 33.945,
+      "h": 0.0,
+      "color": "#686869"
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 159.8474,
+      "text": "LOAD",
+      "size": 3.285,
+      "color": "#c6c8ca",
+      "w": 9.855
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 181.8227,
+      "text": "LEVEL",
+      "size": 4.1063,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 191.1546,
+      "text": "0",
+      "size": 3.5587,
+      "color": "#afb6bd",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 200.7876,
+      "text": "−6",
+      "size": 3.5587,
+      "color": "#afb6bd",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 210.4206,
+      "text": "−12",
+      "size": 3.5587,
+      "color": "#afb6bd",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 220.0536,
+      "text": "−24",
+      "size": 3.5587,
+      "color": "#afb6bd",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 238.9837,
+      "y": 280.2598,
+      "text": "CUE MIX",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 138.2438,
+      "y": 31.6082,
+      "text": "FX 1",
+      "size": 5.475,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 18.8887,
+      "y": 46.9608,
+      "text": "DRY/WET",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 17.7937
+    },
+    {
+      "type": "text",
+      "x": 54.4763,
+      "y": 46.9608,
+      "text": "1",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 87.6,
+      "y": 46.9608,
+      "text": "2",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 120.7237,
+      "y": 46.9608,
+      "text": "3",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "panel",
+      "x": 22.4475,
+      "y": 232.3959,
+      "w": 29.8388,
+      "h": 86.9979,
+      "color": "#43505b",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 19.71,
+      "y": 207.7113,
+      "text": "RESET",
+      "size": 3.5587,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 22.4475,
+      "y": 271.2289,
+      "text": "TEMPO",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 91.4325,
+      "y": 202.8948,
+      "text": "LOOP",
+      "size": 4.1063,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 91.4325,
+      "y": 228.1814,
+      "text": "CUE / SAMPLES",
+      "size": 3.8325,
+      "color": "#ffad31",
+      "w": 32.85
+    },
+    {
+      "type": "panel",
+      "x": 91.4325,
+      "y": 242.6309,
+      "w": 101.2875,
+      "h": 22.5773,
+      "color": "#b98226",
+      "style": "border"
+    },
+    {
+      "type": "text",
+      "x": 179.3063,
+      "y": 47.2619,
+      "text": "FX",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 424.0387,
+      "y": 31.6082,
+      "text": "FX 2",
+      "size": 5.475,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 304.6837,
+      "y": 46.9608,
+      "text": "DRY/WET",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 17.7937
+    },
+    {
+      "type": "text",
+      "x": 340.2713,
+      "y": 46.9608,
+      "text": "1",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 373.395,
+      "y": 46.9608,
+      "text": "2",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 406.5188,
+      "y": 46.9608,
+      "text": "3",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "panel",
+      "x": 415.5525,
+      "y": 232.3959,
+      "w": 29.8388,
+      "h": 86.9979,
+      "color": "#43505b",
+      "style": ""
+    },
+    {
+      "type": "text",
+      "x": 418.29,
+      "y": 207.7113,
+      "text": "RESET",
+      "size": 3.5587,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 415.5525,
+      "y": 271.2289,
+      "text": "TEMPO",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 348.7575,
+      "y": 202.8948,
+      "text": "LOOP",
+      "size": 4.1063,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 348.7575,
+      "y": 228.1814,
+      "text": "CUE / SAMPLES",
+      "size": 3.8325,
+      "color": "#ffad31",
+      "w": 32.85
+    },
+    {
+      "type": "panel",
+      "x": 348.7575,
+      "y": 242.6309,
+      "w": 101.2875,
+      "h": 22.5773,
+      "color": "#b98226",
+      "style": "border"
+    },
+    {
+      "type": "text",
+      "x": 258.6937,
+      "y": 47.2619,
+      "text": "FX",
+      "size": 3.8325,
+      "color": "#c6c8ca",
+      "w": 32.85
+    },
+    {
+      "type": "text",
+      "x": 219.0,
+      "y": 229.6866,
+      "text": "−36",
+      "size": 3.5587,
+      "color": "#afb6bd",
+      "w": 10.1288
+    },
+    {
+      "type": "line",
+      "x": 65.7,
+      "y": 202.8948,
+      "w": 16.1513,
+      "h": 0.0,
+      "color": "#8c9195"
+    },
+    {
+      "type": "line",
+      "x": 101.0138,
+      "y": 202.8948,
+      "w": 16.1513,
+      "h": 0.0,
+      "color": "#8c9195"
+    },
+    {
+      "type": "line",
+      "x": 323.025,
+      "y": 202.8948,
+      "w": 16.1513,
+      "h": 0.0,
+      "color": "#8c9195"
+    },
+    {
+      "type": "line",
+      "x": 358.3388,
+      "y": 202.8948,
+      "w": 16.1513,
+      "h": 0.0,
+      "color": "#8c9195"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 78.2925,
+      "y": 275.4433,
+      "w": 13.14,
+      "text": "MASTER"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 104.5725,
+      "y": 275.4433,
+      "w": 13.14,
+      "text": "I◀"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 130.8525,
+      "y": 275.4433,
+      "w": 13.14,
+      "text": "KEYLOCK"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 44.895,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "MOVE"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 58.3087,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "ACTIVE"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 124.83,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "SIZE"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 137.1488,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "SET"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 335.6175,
+      "y": 275.4433,
+      "w": 13.14,
+      "text": "MASTER"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 361.8975,
+      "y": 275.4433,
+      "w": 13.14,
+      "text": "I◀"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 388.1775,
+      "y": 275.4433,
+      "w": 13.14,
+      "text": "KEYLOCK"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 302.22,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "MOVE"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 315.6338,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "ACTIVE"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 382.155,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "SIZE"
+    },
+    {
+      "size": 2.7375,
+      "type": "text",
+      "color": "#d0d3d5",
+      "x": 394.4737,
+      "y": 226.3753,
+      "w": 13.14,
+      "text": "SET"
+    },
+    {
+      "type": "line",
+      "color": "#0a0b0d",
+      "x": 199.29,
+      "y": 118.9072,
+      "w": 39.42,
+      "h": 0.0
+    },
+    {
+      "size": 3.5587,
+      "type": "text",
+      "color": "#ececec",
+      "x": 219.0,
+      "y": 18.9649,
+      "w": 19.1625,
+      "text": "MAIN"
+    },
+    {
+      "size": 3.285,
+      "type": "text",
+      "color": "#ffb239",
+      "x": 219.0,
+      "y": 108.3711,
+      "w": 10.1288,
+      "text": "ON"
+    }
+  ],
+  "controls": [
+    {
+      "id": "S2 Sampler gain",
+      "type": "knob",
+      "label": "SAMPLES",
+      "x": 219.0,
+      "y": 87.299,
+      "w": 15.33,
+      "h": 15.33,
+      "color": "#ffad31",
+      "style": "barrel",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 15.33,
+        "h": 15.33,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 14.4102
+    },
+    {
+      "id": "S2 Browse",
+      "type": "encoder",
+      "label": "BROWSE",
+      "x": 219.0,
+      "y": 139.6784,
+      "w": 17.2462,
+      "h": 17.2462,
+      "press": "S2 Browse press",
+      "material": "rubber",
+      "style": "grip",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 17.2462,
+        "h": 17.2462,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 10.1753
+    },
+    {
+      "id": "S2 Crossfader",
+      "type": "crossfader",
+      "label": "",
+      "x": 219.0,
+      "y": 261.2948,
+      "w": 63.51,
+      "h": 20.7711,
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 63.51,
+        "h": 20.7711,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 10.2493,
+        "h": 19.9403
+      },
+      "travel": 48.9027,
+      "thickness": 11.5444
+    },
+    {
+      "id": "S2 Headphone mix",
+      "type": "knob",
+      "label": "",
+      "x": 259.515,
+      "y": 279.3567,
+      "w": 8.4863,
+      "h": 8.4863,
+      "style": "mini",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.4863,
+        "h": 8.4863,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 7.9771
+    },
+    {
+      "id": "S2 L FX mix",
+      "type": "knob",
+      "label": "",
+      "x": 21.3525,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.25,
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 L FX focus",
+      "type": "button",
+      "label": "⏻",
+      "x": 34.7662,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 L FX 1 knob",
+      "type": "knob",
+      "label": "",
+      "x": 54.4763,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.5,
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 L FX 1 button",
+      "type": "button",
+      "label": "",
+      "x": 67.0687,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 L FX 2 knob",
+      "type": "knob",
+      "label": "",
+      "x": 87.6,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.5,
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 L FX 2 button",
+      "type": "button",
+      "label": "",
+      "x": 100.1925,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 L FX 3 knob",
+      "type": "knob",
+      "label": "",
+      "x": 120.7237,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.5,
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 L FX 3 button",
+      "type": "button",
+      "label": "",
+      "x": 133.3162,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 L jog",
+      "type": "jog",
+      "label": "A",
+      "x": 76.1025,
+      "y": 121.6165,
+      "w": 122.64,
+      "h": 122.64,
+      "press": "S2 L jog touch",
+      "material": "metal",
+      "style": "ribbed",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 122.64,
+        "h": 122.64,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.9748
+    },
+    {
+      "id": "S2 L Reset",
+      "type": "button",
+      "label": "",
+      "x": 19.71,
+      "y": 198.3794,
+      "w": 8.76,
+      "h": 8.76,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.76,
+        "h": 8.76,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9272
+      },
+      "thickness": 2.5765
+    },
+    {
+      "id": "S2 L Tempo",
+      "type": "fader",
+      "label": "",
+      "x": 21.0787,
+      "y": 236.9113,
+      "w": 22.1737,
+      "h": 66.8289,
+      "style": "left",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.1737,
+        "h": 66.8289,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 21.7302,
+        "h": 11.1693
+      },
+      "travel": 53.4631,
+      "thickness": 12.5807
+    },
+    {
+      "id": "S2 L Loop left",
+      "type": "encoder",
+      "label": "",
+      "x": 52.0125,
+      "y": 211.9258,
+      "w": 16.9725,
+      "h": 16.9725,
+      "press": "S2 L Loop left press",
+      "style": "grip",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 16.9725,
+        "h": 16.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 10.0138
+    },
+    {
+      "id": "S2 L Loop In",
+      "type": "button",
+      "label": "IN",
+      "x": 78.2925,
+      "y": 214.033,
+      "w": 18.615,
+      "h": 11.7402,
+      "color": "#a2ed6b",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.615,
+        "h": 11.7402,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.6395,
+        "spread": 2.5828
+      },
+      "thickness": 3.4242
+    },
+    {
+      "id": "S2 L Loop right",
+      "type": "encoder",
+      "label": "",
+      "x": 130.8525,
+      "y": 211.9258,
+      "w": 16.9725,
+      "h": 16.9725,
+      "press": "S2 L Loop right press",
+      "style": "grip",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 16.9725,
+        "h": 16.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 10.0138
+    },
+    {
+      "id": "S2 L Loop Out",
+      "type": "button",
+      "label": "OUT",
+      "x": 104.5725,
+      "y": 214.033,
+      "w": 18.615,
+      "h": 11.7402,
+      "color": "#a2ed6b",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.615,
+        "h": 11.7402,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.6395,
+        "spread": 2.5828
+      },
+      "thickness": 3.4242
+    },
+    {
+      "id": "S2 L pad 1",
+      "type": "pad",
+      "label": "1",
+      "x": 52.0125,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#a2ed6b",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 L Shift",
+      "type": "button",
+      "label": "SHIFT",
+      "x": 52.0125,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#afb6bd",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 L pad 2",
+      "type": "pad",
+      "label": "2",
+      "x": 78.2925,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#16d9ff",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 L Sync",
+      "type": "button",
+      "label": "SYNC",
+      "x": 78.2925,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#ffad31",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 L pad 3",
+      "type": "pad",
+      "label": "3",
+      "x": 104.5725,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#16d9ff",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 L Cue",
+      "type": "button",
+      "label": "CUE",
+      "x": 104.5725,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#16d9ff",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 L pad 4",
+      "type": "pad",
+      "label": "4",
+      "x": 130.8525,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#a2ed6b",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 L Play",
+      "type": "button",
+      "label": "PLAY",
+      "x": 130.8525,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#a2ed6b",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 L Gain",
+      "type": "encoder",
+      "label": "GAIN",
+      "x": 179.3063,
+      "y": 31.9093,
+      "w": 13.14,
+      "h": 13.14,
+      "press": "S2 L Gain press",
+      "style": "barrel",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 13.14,
+        "h": 13.14,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.3516
+    },
+    {
+      "id": "S2 L FX 1 assign",
+      "type": "button",
+      "label": "1",
+      "x": 169.4512,
+      "y": 47.2619,
+      "w": 8.4863,
+      "h": 8.4863,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.4863,
+        "h": 8.4863,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.867
+      },
+      "thickness": 2.496
+    },
+    {
+      "id": "S2 L FX 2 assign",
+      "type": "button",
+      "label": "2",
+      "x": 189.1612,
+      "y": 47.2619,
+      "w": 8.4863,
+      "h": 8.4863,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.4863,
+        "h": 8.4863,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.867
+      },
+      "thickness": 2.496
+    },
+    {
+      "id": "S2 L Samples",
+      "type": "button",
+      "label": "A",
+      "x": 207.2287,
+      "y": 108.3711,
+      "w": 9.0337,
+      "h": 9.0337,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0337,
+        "h": 9.0337,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9874
+      },
+      "thickness": 2.657
+    },
+    {
+      "id": "S2 L Load",
+      "type": "button",
+      "label": "A",
+      "x": 207.2287,
+      "y": 159.8474,
+      "w": 9.0337,
+      "h": 9.0337,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0337,
+        "h": 9.0337,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9874
+      },
+      "thickness": 2.657
+    },
+    {
+      "id": "S2 L EQ High",
+      "type": "knob",
+      "label": "HI",
+      "x": 179.3063,
+      "y": 76.1608,
+      "w": 14.5087,
+      "h": 14.5087,
+      "style": "barrel",
+      "below": true,
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.5087,
+        "h": 14.5087,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.6382
+    },
+    {
+      "id": "S2 L EQ Mid",
+      "type": "knob",
+      "label": "MID",
+      "x": 179.3063,
+      "y": 108.0701,
+      "w": 14.5087,
+      "h": 14.5087,
+      "style": "barrel",
+      "below": true,
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.5087,
+        "h": 14.5087,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.6382
+    },
+    {
+      "id": "S2 L EQ Low",
+      "type": "knob",
+      "label": "LOW",
+      "x": 179.3063,
+      "y": 139.9794,
+      "w": 14.5087,
+      "h": 14.5087,
+      "style": "barrel",
+      "below": true,
+      "deck": "A",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.5087,
+        "h": 14.5087,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.6382
+    },
+    {
+      "id": "S2 L Headphone cue",
+      "type": "button",
+      "label": "CUE",
+      "x": 179.3063,
+      "y": 166.4701,
+      "w": 19.1625,
+      "h": 12.3423,
+      "color": "#ffad31",
+      "style": "solid",
+      "material": "plastic",
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.1625,
+        "h": 12.3423,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.7153
+      },
+      "thickness": 3.9134
+    },
+    {
+      "id": "S2 L Volume fader",
+      "type": "fader",
+      "label": "",
+      "x": 179.3063,
+      "y": 213.1299,
+      "w": 25.7325,
+      "h": 61.7113,
+      "initial": 0.64,
+      "deck": "A",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.7325,
+        "h": 61.7113,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 20.8433,
+        "h": 10.7135
+      },
+      "travel": 49.369,
+      "thickness": 12.0672
+    },
+    {
+      "id": "meter.L",
+      "type": "meter",
+      "label": "A",
+      "x": 210.24,
+      "y": 210.4206,
+      "w": 5.2012,
+      "h": 48.1649,
+      "segments": 5,
+      "side": "left",
+      "thresholdsDb": [
+        -36,
+        -24,
+        -12,
+        -6,
+        -0.175478486150103
+      ],
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 5.2012,
+        "h": 48.1649,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.1443
+      },
+      "thickness": 1
+    },
+    {
+      "id": "S2 R FX mix",
+      "type": "knob",
+      "label": "",
+      "x": 307.1475,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.25,
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 R FX focus",
+      "type": "button",
+      "label": "⏻",
+      "x": 320.5612,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 R FX 1 knob",
+      "type": "knob",
+      "label": "",
+      "x": 340.2713,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.5,
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 R FX 1 button",
+      "type": "button",
+      "label": "",
+      "x": 352.8637,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 R FX 2 knob",
+      "type": "knob",
+      "label": "",
+      "x": 373.395,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.5,
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 R FX 2 button",
+      "type": "button",
+      "label": "",
+      "x": 385.9875,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 R FX 3 knob",
+      "type": "knob",
+      "label": "",
+      "x": 406.5188,
+      "y": 31.3072,
+      "w": 14.7825,
+      "h": 14.7825,
+      "initial": 0.5,
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.7825,
+        "h": 14.7825,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.8956
+    },
+    {
+      "id": "S2 R FX 3 button",
+      "type": "button",
+      "label": "",
+      "x": 419.1112,
+      "y": 45.4557,
+      "w": 8.2125,
+      "h": 8.2125,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.2125,
+        "h": 8.2125,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.8068
+      },
+      "thickness": 2.4154
+    },
+    {
+      "id": "S2 R jog",
+      "type": "jog",
+      "label": "B",
+      "x": 361.8975,
+      "y": 121.6165,
+      "w": 122.64,
+      "h": 122.64,
+      "press": "S2 R jog touch",
+      "material": "metal",
+      "style": "ribbed",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 122.64,
+        "h": 122.64,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.9748
+    },
+    {
+      "id": "S2 R Reset",
+      "type": "button",
+      "label": "",
+      "x": 418.29,
+      "y": 198.3794,
+      "w": 8.76,
+      "h": 8.76,
+      "style": "round",
+      "color": "#ffad31",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.76,
+        "h": 8.76,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9272
+      },
+      "thickness": 2.5765
+    },
+    {
+      "id": "S2 R Tempo",
+      "type": "fader",
+      "label": "",
+      "x": 416.9212,
+      "y": 236.9113,
+      "w": 22.1737,
+      "h": 66.8289,
+      "style": "right",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 22.1737,
+        "h": 66.8289,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 21.7302,
+        "h": 11.1693
+      },
+      "travel": 53.4631,
+      "thickness": 12.5807
+    },
+    {
+      "id": "S2 R Loop left",
+      "type": "encoder",
+      "label": "",
+      "x": 309.3375,
+      "y": 211.9258,
+      "w": 16.9725,
+      "h": 16.9725,
+      "press": "S2 R Loop left press",
+      "style": "grip",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 16.9725,
+        "h": 16.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 10.0138
+    },
+    {
+      "id": "S2 R Loop In",
+      "type": "button",
+      "label": "IN",
+      "x": 335.6175,
+      "y": 214.033,
+      "w": 18.615,
+      "h": 11.7402,
+      "color": "#a2ed6b",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.615,
+        "h": 11.7402,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.6395,
+        "spread": 2.5828
+      },
+      "thickness": 3.4242
+    },
+    {
+      "id": "S2 R Loop right",
+      "type": "encoder",
+      "label": "",
+      "x": 388.1775,
+      "y": 211.9258,
+      "w": 16.9725,
+      "h": 16.9725,
+      "press": "S2 R Loop right press",
+      "style": "grip",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 16.9725,
+        "h": 16.9725,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 10.0138
+    },
+    {
+      "id": "S2 R Loop Out",
+      "type": "button",
+      "label": "OUT",
+      "x": 361.8975,
+      "y": 214.033,
+      "w": 18.615,
+      "h": 11.7402,
+      "color": "#a2ed6b",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 18.615,
+        "h": 11.7402,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 3.6395,
+        "spread": 2.5828
+      },
+      "thickness": 3.4242
+    },
+    {
+      "id": "S2 R pad 1",
+      "type": "pad",
+      "label": "1",
+      "x": 309.3375,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#a2ed6b",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 R Shift",
+      "type": "button",
+      "label": "SHIFT",
+      "x": 309.3375,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#afb6bd",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 R pad 2",
+      "type": "pad",
+      "label": "2",
+      "x": 335.6175,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#16d9ff",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 R Sync",
+      "type": "button",
+      "label": "SYNC",
+      "x": 335.6175,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#ffad31",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 R pad 3",
+      "type": "pad",
+      "label": "3",
+      "x": 361.8975,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#16d9ff",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 R Cue",
+      "type": "button",
+      "label": "CUE",
+      "x": 361.8975,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#16d9ff",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 R pad 4",
+      "type": "pad",
+      "label": "4",
+      "x": 388.1775,
+      "y": 242.6309,
+      "w": 19.71,
+      "h": 16.5567,
+      "color": "#a2ed6b",
+      "style": "strip",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 16.5567,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 5.1326,
+        "spread": 3.6425
+      },
+      "thickness": 4.829
+    },
+    {
+      "id": "S2 R Play",
+      "type": "button",
+      "label": "PLAY",
+      "x": 388.1775,
+      "y": 264.6062,
+      "w": 19.71,
+      "h": 15.3526,
+      "color": "#a2ed6b",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.71,
+        "h": 15.3526,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 4.7593,
+        "spread": 3.3776
+      },
+      "thickness": 4.4778
+    },
+    {
+      "id": "S2 R Gain",
+      "type": "encoder",
+      "label": "GAIN",
+      "x": 258.6937,
+      "y": 31.9093,
+      "w": 13.14,
+      "h": 13.14,
+      "press": "S2 R Gain press",
+      "style": "barrel",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 13.14,
+        "h": 13.14,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 12.3516
+    },
+    {
+      "id": "S2 R FX 1 assign",
+      "type": "button",
+      "label": "1",
+      "x": 248.8388,
+      "y": 47.2619,
+      "w": 8.4863,
+      "h": 8.4863,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.4863,
+        "h": 8.4863,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.867
+      },
+      "thickness": 2.496
+    },
+    {
+      "id": "S2 R FX 2 assign",
+      "type": "button",
+      "label": "2",
+      "x": 268.5487,
+      "y": 47.2619,
+      "w": 8.4863,
+      "h": 8.4863,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 8.4863,
+        "h": 8.4863,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.867
+      },
+      "thickness": 2.496
+    },
+    {
+      "id": "S2 R Samples",
+      "type": "button",
+      "label": "B",
+      "x": 230.7712,
+      "y": 108.3711,
+      "w": 9.0337,
+      "h": 9.0337,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0337,
+        "h": 9.0337,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9874
+      },
+      "thickness": 2.657
+    },
+    {
+      "id": "S2 R Load",
+      "type": "button",
+      "label": "B",
+      "x": 230.7712,
+      "y": 159.8474,
+      "w": 9.0337,
+      "h": 9.0337,
+      "color": "#ffad31",
+      "style": "round",
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 9.0337,
+        "h": 9.0337,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.9874
+      },
+      "thickness": 2.657
+    },
+    {
+      "id": "S2 R EQ High",
+      "type": "knob",
+      "label": "HI",
+      "x": 258.6937,
+      "y": 76.1608,
+      "w": 14.5087,
+      "h": 14.5087,
+      "style": "barrel",
+      "below": true,
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.5087,
+        "h": 14.5087,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.6382
+    },
+    {
+      "id": "S2 R EQ Mid",
+      "type": "knob",
+      "label": "MID",
+      "x": 258.6937,
+      "y": 108.0701,
+      "w": 14.5087,
+      "h": 14.5087,
+      "style": "barrel",
+      "below": true,
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.5087,
+        "h": 14.5087,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.6382
+    },
+    {
+      "id": "S2 R EQ Low",
+      "type": "knob",
+      "label": "LOW",
+      "x": 258.6937,
+      "y": 139.9794,
+      "w": 14.5087,
+      "h": 14.5087,
+      "style": "barrel",
+      "below": true,
+      "deck": "B",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 14.5087,
+        "h": 14.5087,
+        "shape": "circle"
+      },
+      "axis": {
+        "x": 0,
+        "y": 0
+      },
+      "thickness": 13.6382
+    },
+    {
+      "id": "S2 R Headphone cue",
+      "type": "button",
+      "label": "CUE",
+      "x": 258.6937,
+      "y": 166.4701,
+      "w": 19.1625,
+      "h": 12.3423,
+      "color": "#ffad31",
+      "style": "solid",
+      "material": "plastic",
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 19.1625,
+        "h": 12.3423,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 2.7153
+      },
+      "thickness": 3.9134
+    },
+    {
+      "id": "S2 R Volume fader",
+      "type": "fader",
+      "label": "",
+      "x": 258.6937,
+      "y": 213.1299,
+      "w": 25.7325,
+      "h": 61.7113,
+      "initial": 0.84,
+      "deck": "B",
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 25.7325,
+        "h": 61.7113,
+        "shape": "rect"
+      },
+      "cap": {
+        "w": 20.8433,
+        "h": 10.7135
+      },
+      "travel": 49.369,
+      "thickness": 12.0672
+    },
+    {
+      "id": "meter.R",
+      "type": "meter",
+      "label": "B",
+      "x": 227.76,
+      "y": 210.4206,
+      "w": 5.2012,
+      "h": 48.1649,
+      "segments": 5,
+      "side": "right",
+      "thresholdsDb": [
+        -36,
+        -24,
+        -12,
+        -6,
+        -0.175478486150103
+      ],
+      "shape": "rect",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 5.2012,
+        "h": 48.1649,
+        "shape": "rect"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.1443
+      },
+      "thickness": 1
+    },
+    {
+      "id": "S2 indicator 33",
+      "type": "led",
+      "label": "!",
+      "x": 219.0,
+      "y": 173.6948,
+      "w": 5.475,
+      "h": 5.475,
+      "color": "#ffae32",
+      "shape": "circle",
+      "rotation": 0,
+      "layer": 0,
+      "allowOverlap": [],
+      "hit": {
+        "x": 0,
+        "y": 0,
+        "w": 5.475,
+        "h": 5.475,
+        "shape": "circle"
+      },
+      "led": {
+        "x": 0,
+        "y": 0,
+        "spread": 1.2045
+      },
+      "thickness": 1
+    }
+  ],
+  "hubPrint": [
+    {
+      "color": "#E8E8E3",
+      "radius": 64
+    },
+    {
+      "color": "#151617",
+      "radius": 51
+    },
+    {
+      "color": "#E8E8E3",
+      "radius": 43
+    },
+    {
+      "color": "#E8E8E3",
+      "width": 18,
+      "points": [
+        [
+          -58,
+          0
+        ],
+        [
+          58,
+          0
+        ]
+      ]
+    },
+    {
+      "color": "#151617",
+      "width": 7,
+      "points": [
+        [
+          -65,
+          -11
+        ],
+        [
+          -38,
+          -11
+        ],
+        [
+          -27,
+          -22
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          27,
+          -22
+        ],
+        [
+          38,
+          -11
+        ],
+        [
+          65,
+          -11
+        ]
+      ]
+    },
+    {
+      "color": "#151617",
+      "width": 7,
+      "points": [
+        [
+          -65,
+          11
+        ],
+        [
+          -38,
+          11
+        ],
+        [
+          -27,
+          22
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          27,
+          22
+        ],
+        [
+          38,
+          11
+        ],
+        [
+          65,
+          11
+        ]
+      ]
+    },
+    {
+      "color": "#151617",
+      "radius": 13
+    }
+  ],
+  "bake": {
+    "version": 1,
+    "plate": "assets/chassis.png",
+    "masks": {
+      "S2 L FX focus": "assets/lamp-005.png",
+      "S2 L FX 1 button": "assets/lamp-007.png",
+      "S2 L FX 2 button": "assets/lamp-009.png",
+      "S2 L FX 3 button": "assets/lamp-011.png",
+      "S2 L Reset": "assets/lamp-013.png",
+      "S2 L Loop In": "assets/lamp-016.png",
+      "S2 L Loop Out": "assets/lamp-018.png",
+      "S2 L pad 1": "assets/lamp-019.png",
+      "S2 L Shift": "assets/lamp-020.png",
+      "S2 L pad 2": "assets/lamp-021.png",
+      "S2 L Sync": "assets/lamp-022.png",
+      "S2 L pad 3": "assets/lamp-023.png",
+      "S2 L Cue": "assets/lamp-024.png",
+      "S2 L pad 4": "assets/lamp-025.png",
+      "S2 L Play": "assets/lamp-026.png",
+      "S2 L FX 1 assign": "assets/lamp-028.png",
+      "S2 L FX 2 assign": "assets/lamp-029.png",
+      "S2 L Samples": "assets/lamp-030.png",
+      "S2 L Load": "assets/lamp-031.png",
+      "S2 L Headphone cue": "assets/lamp-035.png",
+      "meter.L": "assets/lamp-037.png",
+      "S2 R FX focus": "assets/lamp-039.png",
+      "S2 R FX 1 button": "assets/lamp-041.png",
+      "S2 R FX 2 button": "assets/lamp-043.png",
+      "S2 R FX 3 button": "assets/lamp-045.png",
+      "S2 R Reset": "assets/lamp-047.png",
+      "S2 R Loop In": "assets/lamp-050.png",
+      "S2 R Loop Out": "assets/lamp-052.png",
+      "S2 R pad 1": "assets/lamp-053.png",
+      "S2 R Shift": "assets/lamp-054.png",
+      "S2 R pad 2": "assets/lamp-055.png",
+      "S2 R Sync": "assets/lamp-056.png",
+      "S2 R pad 3": "assets/lamp-057.png",
+      "S2 R Cue": "assets/lamp-058.png",
+      "S2 R pad 4": "assets/lamp-059.png",
+      "S2 R Play": "assets/lamp-060.png",
+      "S2 R FX 1 assign": "assets/lamp-062.png",
+      "S2 R FX 2 assign": "assets/lamp-063.png",
+      "S2 R Samples": "assets/lamp-064.png",
+      "S2 R Load": "assets/lamp-065.png",
+      "S2 R Headphone cue": "assets/lamp-069.png",
+      "meter.R": "assets/lamp-071.png",
+      "S2 indicator 33": "assets/lamp-072.png"
+    },
+    "hub": "assets/hub.png"
+  },
+  "finish": {
+    "color": "#303133",
+    "roughness": 0.49,
+    "metallic": 0.57
+  }
+}

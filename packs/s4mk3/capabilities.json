@@ -1,0 +1,16 @@
+{
+  "rgb": false,
+  "paletteSize": 17,
+  "brightnessSteps": 4,
+  "meters": 2,
+  "meterChannels": [
+    "A",
+    "B"
+  ],
+  "ledReadback": false,
+  "verification": "replay",
+  "unconfirmed": [
+    "physical-light",
+    "hardware-meters"
+  ]
+}

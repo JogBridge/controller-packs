@@ -1,0 +1,1117 @@
+{
+  "fields": [
+    {
+      "source": "S4 A FX knob 1",
+      "report": 2,
+      "bit": 248,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A FX button 1",
+      "report": 1,
+      "bit": 22,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A FX knob 2",
+      "report": 2,
+      "bit": 264,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A FX button 2",
+      "report": 1,
+      "bit": 23,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A FX knob 3",
+      "report": 2,
+      "bit": 280,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A FX button 3",
+      "report": 1,
+      "bit": 19,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A FX knob 4",
+      "report": 2,
+      "bit": 296,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A FX button 4",
+      "report": 1,
+      "bit": 18,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Browse",
+      "report": 1,
+      "bit": 168,
+      "size": 4,
+      "kind": "wrap"
+    },
+    {
+      "source": "S4 A Browse press",
+      "report": 1,
+      "bit": 9,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Preview",
+      "report": 1,
+      "bit": 13,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Favorite",
+      "report": 1,
+      "bit": 12,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Playlist",
+      "report": 1,
+      "bit": 17,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A View",
+      "report": 1,
+      "bit": 16,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A jog",
+      "report": 3,
+      "bit": 96,
+      "size": 16,
+      "kind": "wrap",
+      "threshold": 2
+    },
+    {
+      "source": "S4 A jog touch",
+      "report": 1,
+      "bit": 140,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Flux",
+      "report": 1,
+      "bit": 21,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Reverse",
+      "report": 1,
+      "bit": 20,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Turntable",
+      "report": 1,
+      "bit": 53,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Grid",
+      "report": 1,
+      "bit": 54,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Jog mode",
+      "report": 1,
+      "bit": 52,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Master",
+      "report": 1,
+      "bit": 8,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Sync",
+      "report": 1,
+      "bit": 55,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Tempo",
+      "report": 2,
+      "bit": 104,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A Deck A",
+      "report": 1,
+      "bit": 50,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Deck C",
+      "report": 1,
+      "bit": 51,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Shift",
+      "report": 1,
+      "bit": 49,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Move",
+      "report": 1,
+      "bit": 160,
+      "size": 4,
+      "kind": "wrap"
+    },
+    {
+      "source": "S4 A Move press",
+      "report": 1,
+      "bit": 58,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Loop",
+      "report": 1,
+      "bit": 164,
+      "size": 4,
+      "kind": "wrap"
+    },
+    {
+      "source": "S4 A Loop press",
+      "report": 1,
+      "bit": 61,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Cue",
+      "report": 1,
+      "bit": 41,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Play",
+      "report": 1,
+      "bit": 40,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Hotcues",
+      "report": 1,
+      "bit": 42,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Record",
+      "report": 1,
+      "bit": 43,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Samples",
+      "report": 1,
+      "bit": 44,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Mute",
+      "report": 1,
+      "bit": 45,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Stems",
+      "report": 1,
+      "bit": 48,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 1",
+      "report": 1,
+      "bit": 37,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 2",
+      "report": 1,
+      "bit": 36,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 3",
+      "report": 1,
+      "bit": 39,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 4",
+      "report": 1,
+      "bit": 38,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 5",
+      "report": 1,
+      "bit": 35,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 6",
+      "report": 1,
+      "bit": 34,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 7",
+      "report": 1,
+      "bit": 33,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A pad 8",
+      "report": 1,
+      "bit": 32,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B FX knob 1",
+      "report": 2,
+      "bit": 568,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B FX button 1",
+      "report": 1,
+      "bit": 84,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B FX knob 2",
+      "report": 2,
+      "bit": 584,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B FX button 2",
+      "report": 1,
+      "bit": 85,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B FX knob 3",
+      "report": 2,
+      "bit": 600,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B FX button 3",
+      "report": 1,
+      "bit": 86,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B FX knob 4",
+      "report": 2,
+      "bit": 616,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B FX button 4",
+      "report": 1,
+      "bit": 87,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Browse",
+      "report": 1,
+      "bit": 180,
+      "size": 4,
+      "kind": "wrap"
+    },
+    {
+      "source": "S4 B Browse press",
+      "report": 1,
+      "bit": 89,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Preview",
+      "report": 1,
+      "bit": 82,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Favorite",
+      "report": 1,
+      "bit": 81,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Playlist",
+      "report": 1,
+      "bit": 83,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B View",
+      "report": 1,
+      "bit": 80,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B jog",
+      "report": 3,
+      "bit": 320,
+      "size": 16,
+      "kind": "wrap",
+      "threshold": 2
+    },
+    {
+      "source": "S4 B jog touch",
+      "report": 1,
+      "bit": 141,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Flux",
+      "report": 1,
+      "bit": 93,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Reverse",
+      "report": 1,
+      "bit": 92,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Turntable",
+      "report": 1,
+      "bit": 126,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Grid",
+      "report": 1,
+      "bit": 127,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Jog mode",
+      "report": 1,
+      "bit": 120,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Master",
+      "report": 1,
+      "bit": 88,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Sync",
+      "report": 1,
+      "bit": 124,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Tempo",
+      "report": 2,
+      "bit": 88,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B Deck B",
+      "report": 1,
+      "bit": 122,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Deck D",
+      "report": 1,
+      "bit": 123,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Shift",
+      "report": 1,
+      "bit": 121,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Move",
+      "report": 1,
+      "bit": 172,
+      "size": 4,
+      "kind": "wrap"
+    },
+    {
+      "source": "S4 B Move press",
+      "report": 1,
+      "bit": 133,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Loop",
+      "report": 1,
+      "bit": 176,
+      "size": 4,
+      "kind": "wrap"
+    },
+    {
+      "source": "S4 B Loop press",
+      "report": 1,
+      "bit": 130,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Cue",
+      "report": 1,
+      "bit": 125,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Play",
+      "report": 1,
+      "bit": 104,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Hotcues",
+      "report": 1,
+      "bit": 106,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Record",
+      "report": 1,
+      "bit": 107,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Samples",
+      "report": 1,
+      "bit": 108,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Mute",
+      "report": 1,
+      "bit": 109,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Stems",
+      "report": 1,
+      "bit": 105,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 1",
+      "report": 1,
+      "bit": 117,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 2",
+      "report": 1,
+      "bit": 116,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 3",
+      "report": 1,
+      "bit": 119,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 4",
+      "report": 1,
+      "bit": 118,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 5",
+      "report": 1,
+      "bit": 115,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 6",
+      "report": 1,
+      "bit": 114,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 7",
+      "report": 1,
+      "bit": 113,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B pad 8",
+      "report": 1,
+      "bit": 112,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 C Gain",
+      "report": 2,
+      "bit": 120,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 C Gain press",
+      "report": 1,
+      "bit": 25,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 C FX assign 1",
+      "report": 1,
+      "bit": 24,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 C FX assign 2",
+      "report": 1,
+      "bit": 26,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 C EQ HI",
+      "report": 2,
+      "bit": 312,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 C EQ MID",
+      "report": 2,
+      "bit": 328,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 C EQ LOW",
+      "report": 2,
+      "bit": 344,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 C Mixer FX",
+      "report": 2,
+      "bit": 504,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 C FX on",
+      "report": 1,
+      "bit": 65,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 C Cue monitor",
+      "report": 1,
+      "bit": 66,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 C Volume",
+      "report": 2,
+      "bit": 56,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A Gain",
+      "report": 2,
+      "bit": 136,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A Gain press",
+      "report": 1,
+      "bit": 96,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A FX assign 1",
+      "report": 1,
+      "bit": 27,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A FX assign 2",
+      "report": 1,
+      "bit": 28,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A EQ HI",
+      "report": 2,
+      "bit": 360,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A EQ MID",
+      "report": 2,
+      "bit": 376,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A EQ LOW",
+      "report": 2,
+      "bit": 392,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A Mixer FX",
+      "report": 2,
+      "bit": 520,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 A FX on",
+      "report": 1,
+      "bit": 64,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Cue monitor",
+      "report": 1,
+      "bit": 67,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 A Volume",
+      "report": 2,
+      "bit": 24,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B Gain",
+      "report": 2,
+      "bit": 152,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B Gain press",
+      "report": 1,
+      "bit": 97,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B FX assign 1",
+      "report": 1,
+      "bit": 29,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B FX assign 2",
+      "report": 1,
+      "bit": 30,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B EQ HI",
+      "report": 2,
+      "bit": 408,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B EQ MID",
+      "report": 2,
+      "bit": 424,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B EQ LOW",
+      "report": 2,
+      "bit": 440,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B Mixer FX",
+      "report": 2,
+      "bit": 536,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 B FX on",
+      "report": 1,
+      "bit": 69,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Cue monitor",
+      "report": 1,
+      "bit": 70,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 B Volume",
+      "report": 2,
+      "bit": 40,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 D Gain",
+      "report": 2,
+      "bit": 168,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 D Gain press",
+      "report": 1,
+      "bit": 98,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 D FX assign 1",
+      "report": 1,
+      "bit": 31,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 D FX assign 2",
+      "report": 1,
+      "bit": 103,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 D EQ HI",
+      "report": 2,
+      "bit": 456,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 D EQ MID",
+      "report": 2,
+      "bit": 472,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 D EQ LOW",
+      "report": 2,
+      "bit": 488,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 D Mixer FX",
+      "report": 2,
+      "bit": 552,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 D FX on",
+      "report": 1,
+      "bit": 68,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 D Cue monitor",
+      "report": 1,
+      "bit": 71,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 D Volume",
+      "report": 2,
+      "bit": 72,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 MASTER",
+      "report": 2,
+      "bit": 184,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 BOOTH",
+      "report": 2,
+      "bit": 200,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 MIX",
+      "report": 2,
+      "bit": 232,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 VOL",
+      "report": 2,
+      "bit": 216,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    },
+    {
+      "source": "S4 Quantize",
+      "report": 1,
+      "bit": 102,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 select FX 1",
+      "report": 1,
+      "bit": 77,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 select FX 2",
+      "report": 1,
+      "bit": 73,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 select FX 3",
+      "report": 1,
+      "bit": 78,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 select FX 4",
+      "report": 1,
+      "bit": 72,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 select FX 5",
+      "report": 1,
+      "bit": 79,
+      "size": 1,
+      "kind": "button"
+    },
+    {
+      "source": "S4 Crossfader",
+      "report": 2,
+      "bit": 8,
+      "size": 16,
+      "kind": "absolute",
+      "maximum": 4095,
+      "threshold": 12
+    }
+  ],
+  "initialReports": [
+    1,
+    2
+  ]
+}

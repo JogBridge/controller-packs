@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "version": "1.0.0",
+  "license": "LicenseRef-JogBridge",
+  "id": "mixstream",
+  "name": "Mixstream Pro",
+  "manufacturer": "Numark",
+  "transport": "midi",
+  "port": "Mixstream Pro",
+  "ports": [
+    "Numark Mixstream Pro"
+  ],
+  "legacyNames": ["Mixstream Pro"],
+  "defaultBindings": {
+    "MIDI ch3 CC 77": {"action":"mouseX","mode":"delta","gain":3},
+    "MIDI ch4 CC 77": {"action":"scroll","mode":"delta","gain":0.05},
+    "MIDI ch3 note 15": {"action":"key","output":"A"},
+    "MIDI ch3 note 16": {"action":"key","output":"S"},
+    "MIDI ch3 note 17": {"action":"click","output":"left"},
+    "MIDI ch3 note 18": {"action":"click","output":"right"},
+    "MIDI ch4 note 15": {"action":"key","output":"A"},
+    "MIDI ch4 note 16": {"action":"key","output":"S"},
+    "MIDI ch4 note 17": {"action":"click","output":"left"},
+    "MIDI ch4 note 18": {"action":"click","output":"right"}
+  }
+}

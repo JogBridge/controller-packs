@@ -1,0 +1,1187 @@
+{
+  "version": 2,
+  "transport": "hid",
+  "metersFollowAll": false,
+  "reports": {
+    "buttons": {
+      "report_id": 128,
+      "length": 95
+    },
+    "channels": {
+      "report_id": 129,
+      "length": 79,
+      "paddedLength": 95
+    }
+  },
+  "palette": {
+    "#ff0000": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "#ff7600": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "#ff9600": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "#ffb600": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "#ffff00": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "#a1ff00": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "#00ff00": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "#00ff5b": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "#00ffff": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "#00b5ff": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "#0000ff": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "#ff00ff": [
+      48,
+      49,
+      50,
+      51
+    ],
+    "#ad65ff": [
+      52,
+      53,
+      54,
+      55
+    ],
+    "#ff0097": [
+      56,
+      57,
+      58,
+      59
+    ],
+    "#ff599e": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "#ff5979": [
+      64,
+      65,
+      66,
+      67
+    ],
+    "#ffffff": [
+      68,
+      69,
+      70,
+      71
+    ]
+  },
+  "leds": {
+    "S4 A pad 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 1,
+        "paletteDefault": "#ffffff"
+      }
+    },
+    "S4 A pad 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 2,
+        "paletteDefault": "#00b5ff"
+      }
+    },
+    "S4 A pad 3": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 3,
+        "paletteDefault": "#00ff5b"
+      }
+    },
+    "S4 A pad 4": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 4,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 A pad 5": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 5,
+        "paletteDefault": "#ffffff"
+      }
+    },
+    "S4 A pad 6": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 6,
+        "paletteDefault": "#00b5ff"
+      }
+    },
+    "S4 A pad 7": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 7,
+        "paletteDefault": "#00ff5b"
+      }
+    },
+    "S4 A pad 8": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 8,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 A Cue": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 9,
+        "paletteDefault": "#ff9600"
+      }
+    },
+    "S4 A Hotcues": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 10,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 A Stems": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 11,
+        "paletteDefault": "#00ff00"
+      }
+    },
+    "S4 A Tempo": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 12,
+        "paletteDefault": "#ffffff"
+      }
+    },
+    "S4 A Deck A": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 13,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 A Deck C": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 14,
+        "paletteDefault": "#ffff00"
+      }
+    },
+    "S4 A Sync": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 15,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 A Master": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 16,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 A Jog mode": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 17,
+        "paletteDefault": "#00b5ff"
+      }
+    },
+    "S4 A Turntable": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 18,
+        "paletteDefault": "#ff0000"
+      }
+    },
+    "S4 A Grid": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 19,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A View": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 20,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Playlist": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 21,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Favorite": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 22,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Preview": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 23,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Play": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 56,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Record": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 57,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Samples": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 58,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 A Mute": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 59,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Shift": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 60,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Reverse": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 61,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Flux": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 62,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX button 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 63,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX button 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 64,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX button 3": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 65,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX button 4": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 66,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B pad 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 24,
+        "paletteDefault": "#ffffff"
+      }
+    },
+    "S4 B pad 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 25,
+        "paletteDefault": "#00b5ff"
+      }
+    },
+    "S4 B pad 3": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 26,
+        "paletteDefault": "#00ff5b"
+      }
+    },
+    "S4 B pad 4": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 27,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 B pad 5": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 28,
+        "paletteDefault": "#ffffff"
+      }
+    },
+    "S4 B pad 6": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 29,
+        "paletteDefault": "#00b5ff"
+      }
+    },
+    "S4 B pad 7": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 30,
+        "paletteDefault": "#00ff5b"
+      }
+    },
+    "S4 B pad 8": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 31,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 B Cue": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 32,
+        "paletteDefault": "#ff9600"
+      }
+    },
+    "S4 B Hotcues": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 33,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 B Stems": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 34,
+        "paletteDefault": "#00ff00"
+      }
+    },
+    "S4 B Tempo": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 35,
+        "paletteDefault": "#ffffff"
+      }
+    },
+    "S4 B Deck B": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 36,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 B Deck D": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 37,
+        "paletteDefault": "#ff00ff"
+      }
+    },
+    "S4 B Sync": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 38,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 B Master": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 39,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 B Jog mode": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 40,
+        "paletteDefault": "#00b5ff"
+      }
+    },
+    "S4 B Turntable": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 41,
+        "paletteDefault": "#ff0000"
+      }
+    },
+    "S4 B Grid": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 42,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B View": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 43,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Playlist": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 44,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Favorite": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 45,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Preview": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 46,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Play": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 67,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Record": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 68,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Samples": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 69,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 B Mute": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 70,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Shift": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 71,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Reverse": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 72,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Flux": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 73,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX button 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 74,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX button 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 75,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX button 3": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 76,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX button 4": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 77,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX on": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 47,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 A Cue monitor": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 78,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX assign 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 79,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A FX assign 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 80,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 A Gain press": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 81,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX on": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 48,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 B Cue monitor": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 82,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX assign 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 83,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B FX assign 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 84,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 B Gain press": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 85,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 C FX on": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 49,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 C Cue monitor": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 86,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 C FX assign 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 87,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 C FX assign 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 88,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 C Gain press": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 89,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 D FX on": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 50,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 D Cue monitor": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 90,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 D FX assign 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 91,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 D FX assign 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 92,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 D Gain press": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 93,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    },
+    "S4 select FX 1": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 51,
+        "paletteDefault": "#ff0000"
+      }
+    },
+    "S4 select FX 2": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 52,
+        "paletteDefault": "#00ff00"
+      }
+    },
+    "S4 select FX 3": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 53,
+        "paletteDefault": "#0000ff"
+      }
+    },
+    "S4 select FX 4": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 54,
+        "paletteDefault": "#ffff00"
+      }
+    },
+    "S4 select FX 5": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 55,
+        "paletteDefault": "#00ffff"
+      }
+    },
+    "S4 Quantize": {
+      "output": {
+        "type": "hid",
+        "report": "buttons",
+        "offset": 94,
+        "paletteDefault": "#ffffff",
+        "fixed": true
+      }
+    }
+  },
+  "meters": [
+    {
+      "kind": "segments",
+      "source": "left",
+      "segments": [
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 1
+          },
+          "on": 127,
+          "threshold_db": -48
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 2
+          },
+          "on": 127,
+          "threshold_db": -42
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 3
+          },
+          "on": 127,
+          "threshold_db": -36
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 4
+          },
+          "on": 127,
+          "threshold_db": -30
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 5
+          },
+          "on": 127,
+          "threshold_db": -26
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 6
+          },
+          "on": 127,
+          "threshold_db": -22
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 7
+          },
+          "on": 127,
+          "threshold_db": -18
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 8
+          },
+          "on": 127,
+          "threshold_db": -15
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 9
+          },
+          "on": 127,
+          "threshold_db": -12
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 10
+          },
+          "on": 127,
+          "threshold_db": -9
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 11
+          },
+          "on": 127,
+          "threshold_db": -6
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 12
+          },
+          "on": 127,
+          "threshold_db": -4
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 13
+          },
+          "on": 127,
+          "threshold_db": -2
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 14
+          },
+          "on": 127,
+          "threshold_db": -0.5
+        }
+      ]
+    },
+    {
+      "kind": "segments",
+      "source": "right",
+      "segments": [
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 16
+          },
+          "on": 127,
+          "threshold_db": -48
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 17
+          },
+          "on": 127,
+          "threshold_db": -42
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 18
+          },
+          "on": 127,
+          "threshold_db": -36
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 19
+          },
+          "on": 127,
+          "threshold_db": -30
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 20
+          },
+          "on": 127,
+          "threshold_db": -26
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 21
+          },
+          "on": 127,
+          "threshold_db": -22
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 22
+          },
+          "on": 127,
+          "threshold_db": -18
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 23
+          },
+          "on": 127,
+          "threshold_db": -15
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 24
+          },
+          "on": 127,
+          "threshold_db": -12
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 25
+          },
+          "on": 127,
+          "threshold_db": -9
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 26
+          },
+          "on": 127,
+          "threshold_db": -6
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 27
+          },
+          "on": 127,
+          "threshold_db": -4
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 28
+          },
+          "on": 127,
+          "threshold_db": -2
+        },
+        {
+          "output": {
+            "type": "hid",
+            "report": "channels",
+            "offset": 29
+          },
+          "on": 127,
+          "threshold_db": -0.5
+        }
+      ]
+    }
+  ]
+}

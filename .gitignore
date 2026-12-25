@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+workspace.json
+*.zip
+.DS_Store
+Thumbs.db

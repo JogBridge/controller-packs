@@ -1,0 +1,8 @@
+{
+  "rgb": false,
+  "brightnessSteps": 3,
+  "ledReadback": false,
+  "meters": 2,
+  "mode": "Computer Mode",
+  "verification": "replay"
+}
