@@ -2,6 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge Controller Packs</h1>
+<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
 <p align="center">Hardware definitions for the JogBridge desktop app.</p>
 <p align="center">
   <a href="#catalog">Catalog</a> ·
@@ -13,6 +14,8 @@
 A pack tells JogBridge where each control sits, which input it sends, and which LEDs the app can drive. Keyboard shortcuts, macros and app-specific bindings belong to the user’s local profile.
 
 ## Catalog
+
+JogBridge includes [31 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers). The four definitions below are available in this repository.
 
 | Controller | Protocol | Controls | Verification |
 | --- | --- | ---: | --- |
@@ -27,7 +30,7 @@ The S2 MK1 was detected on Windows and returned input snapshots. Its driver acce
 
 ### Install a pack
 
-JogBridge 1.0.0 already includes the four models above. To try a new definition, download and extract this repository, open **Pack editor → Import**, then select the folder containing `manifest.json`. Test with **Virtual device** before selecting a physical input. JogBridge rejects duplicate IDs. Choose **Save copy** when editing a bundled pack.
+The four models above come with JogBridge. To try a new definition, download and extract this repository, open **Pack editor → Import**, then select the folder containing `manifest.json`. Test with **Virtual device** before selecting a physical input. JogBridge rejects duplicate IDs. Choose **Save copy** when editing a bundled pack.
 
 ## Build a pack
 
