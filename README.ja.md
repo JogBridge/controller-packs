@@ -4,7 +4,7 @@
 <h1 align="center">JogBridge コントローラーパック</h1>
 <p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
 <p align="center">
-  <a href="https://jogbridge.riyo.me/?lang=ja#controllers">同梱の91機種を検索</a> ·
+  <a href="https://jogbridge.riyo.me/?lang=ja#controllers">同梱の105機種を検索</a> ·
   <a href="https://github.com/JogBridge/community/issues/new?template=01-controller-ja.yml">機種をリクエスト</a> ·
   <a href="https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ja.yml">実機テストの結果を送る</a>
 </p>
@@ -13,7 +13,7 @@
 
 ## 公開パック一覧
 
-Windows版には[91機種のレイアウト](https://jogbridge.riyo.me/?lang=ja#controllers)を同梱しています。このリポジトリで定義ファイルを公開しているのは次の4機種です。
+Windows版には[105機種のレイアウト](https://jogbridge.riyo.me/?lang=ja#controllers)を同梱しています。このリポジトリで定義ファイルを公開しているのは次の4機種です。
 
 | 機種 | 入力方式 | 部品数 | 確認状況 |
 | --- | --- | ---: | --- |
