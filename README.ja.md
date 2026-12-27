@@ -2,7 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge コントローラーパック</h1>
-<p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
+<p align="center"><a href="README.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center">
   <a href="https://jogbridge.riyo.me/?lang=ja#controllers">同梱の105機種を検索</a> ·
   <a href="https://github.com/JogBridge/community/issues/new?template=01-controller-ja.yml">機種をリクエスト</a> ·

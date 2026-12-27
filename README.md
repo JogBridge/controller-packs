@@ -2,7 +2,7 @@
   <img src="assets/jogbridge.png" alt="" width="72">
 </p>
 <h1 align="center">JogBridge Controller Packs</h1>
-<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
+<p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 <p align="center">Hardware definitions for the JogBridge desktop app.</p>
 <p align="center">
   <a href="#catalog">Catalog</a> ·
