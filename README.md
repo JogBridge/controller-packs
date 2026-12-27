@@ -15,7 +15,7 @@ A pack tells JogBridge where each control sits, which input it sends, and which 
 
 ## Catalog
 
-JogBridge includes [31 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers). The four definitions below are available in this repository.
+JogBridge includes [32 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers). The four definitions below are available in this repository.
 
 | Controller | Protocol | Controls | Verification |
 | --- | --- | ---: | --- |
